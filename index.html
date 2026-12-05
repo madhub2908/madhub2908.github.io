@@ -360,6 +360,38 @@ section { padding: 6rem 0; }
  top: 0.22rem;
 }
 /* ── THINKING / POSTS ───────────────────────────────────── */
+.lab { background: var(--grey-light); }
+.lab-feature {
+ display: grid;
+ grid-template-columns: 1.6fr 1fr;
+ gap: 2.5rem;
+ margin-top: 3rem;
+ background: var(--white);
+ border: 1px solid rgba(79,70,229,0.15);
+ border-radius: 8px;
+ padding: 2.5rem;
+ text-decoration: none;
+ transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+.lab-feature:hover {
+ border-color: var(--indigo);
+ box-shadow: 0 8px 32px rgba(79,70,229,0.12);
+ transform: translateY(-2px);
+}
+.lab-title {
+ font-family: var(--serif);
+ font-size: 1.55rem;
+ color: var(--indigo-dark);
+ line-height: 1.25;
+ margin-bottom: 0.9rem;
+}
+.lab-stats { display: grid; gap: 1.2rem; align-content: center; border-left: 1px solid rgba(79,70,229,0.15); padding-left: 2rem; }
+.lab-stat { display: flex; flex-direction: column; }
+.lab-stat-num { font-family: var(--serif); font-size: 1.8rem; color: var(--indigo); line-height: 1.1; }
+.lab-stat-label { font-size: 0.8rem; color: var(--grey); }
+.lab-more { margin-top: 1.5rem; font-size: 0.85rem; color: var(--grey); }
+.lab-more a { color: var(--indigo); text-decoration: none; font-family: var(--mono); font-size: 0.8rem; }
+.lab-more a:hover { text-decoration: underline; }
 .thinking { background: var(--white); }
 .posts-grid {
  display: grid;
@@ -529,6 +561,8 @@ footer {
  .about-grid { grid-template-columns: 1fr; gap: 3rem; }
  .exp-item { grid-template-columns: 1fr; gap: 0.5rem; }
  .posts-grid { grid-template-columns: 1fr; }
+ .lab-feature { grid-template-columns: 1fr; padding: 1.8rem; gap: 1.5rem; }
+ .lab-stats { border-left: none; padding-left: 0; border-top: 1px solid rgba(79,70,229,0.15); padding-top: 1.2rem; }
  .creds-grid { grid-template-columns: 1fr 1fr; }
  .downloads-grid { grid-template-columns: 1fr; }
  .container { padding: 0 1.5rem; }
@@ -546,6 +580,7 @@ footer {
 <ul class="nav-links">
 <li><a href="#about">About</a></li>
 <li><a href="#experience">Experience</a></li>
+<li><a href="#lab">Lab</a></li>
 <li><a href="#thinking">Thinking</a></li>
 <li><a href="#downloads" class="nav-cta">Download CV</a></li>
 </ul>
@@ -717,6 +752,29 @@ footer {
 </div>
 </section>
 <!-- THINKING -->
+<section class="lab" id="lab">
+<div class="container">
+<p class="section-label">// Lab</p>
+<h2 class="section-title">Things I've <em>built and tested</em></h2>
+<a href="/fabrication-eval.html" class="lab-feature">
+<div class="lab-feature-text">
+<div class="post-tag">Applied AI · Evaluation · Claude</div>
+<div class="lab-title">Does the AI make it up? Measuring fabrication in LLM CV tailoring</div>
+<div class="post-excerpt">I built an evaluation harness to measure how often an LLM invents experience when tailoring a CV, tested three prompting approaches across 30 trap-laden cases, and checked the AI judge against my own labels. A strict prompt cut fabrication from 85% to 15%; a self-check loop took it to zero.</div>
+<div class="post-link">Read the case study →</div>
+</div>
+<div class="lab-stats">
+<div class="lab-stat"><span class="lab-stat-num">85% → 0%</span><span class="lab-stat-label">Fabrication rate</span></div>
+<div class="lab-stat"><span class="lab-stat-num">30</span><span class="lab-stat-label">Trap-laden test cases</span></div>
+<div class="lab-stat"><span class="lab-stat-num">80%</span><span class="lab-stat-label">Judge agreement with human labels</span></div>
+</div>
+</a>
+<div class="lab-more">
+<a href="https://github.com/madhub2908/ai-resume-tailor" target="_blank">ai-resume-tailor</a> ·
+<a href="https://github.com/madhub2908/nsw-da-watch-agent" target="_blank">nsw-da-watch-agent</a>
+</div>
+</div>
+</section>
 <section class="thinking" id="thinking">
 <div class="container">
 <p class="section-label">// Thinking</p>
