@@ -216,7 +216,21 @@ footer a { color: var(--indigo-mid); }
     </table>
    </div>
    <p>The strict checker never let an invention through, but it flagged fair statements like "has inventory handling skills" for a warehouse supervisor. When I calibrated it to accept fair paraphrase, false alarms dropped, but it started passing borderline claims I'd rejected.</p>
-   <p><strong>Strictness turned out to be a dial, not a fix.</strong> And the human side wasn't perfectly consistent either: I accepted "IT operations background" but rejected "technical troubleshooting" for the same candidate. The line between fair inference and embellishment is genuinely fuzzy.</p>
+   <p><strong>Same accuracy, different mistakes. Strictness turned out to be a dial, not a fix.</strong> And the human side wasn't perfectly consistent either: I accepted "IT operations background" but rejected "technical troubleshooting" for the same candidate. The line between fair inference and embellishment is genuinely fuzzy.</p>
+   <p>So rather than pick one, I kept both. The <strong>strict meter is the gate</strong>: it decides whether a rewrite is safe to use, because for a CV a missed invention is the worse mistake. The <strong>calibrated meter is for reporting</strong>: it gives fairer headline numbers. The write-up states which meter produced each number.</p>
+  </section>
+
+  <section>
+   <p class="label">// Build your own</p>
+   <h2>How to build <em>your own meter</em></h2>
+   <p>Nothing here is specific to CVs. The same five steps work for any LLM output you need to trust, whether that's a report summary, a customer letter or an answer drawn from your own data.</p>
+   <div class="steps">
+    <div class="step"><div class="step-n">1</div><p><strong>Write test cases where you already know the answer.</strong> 10 to 20 is enough to start. Include traps: inputs that tempt the model to say something that isn't true.</p></div>
+    <div class="step"><div class="step-n">2</div><p><strong>Make the judge show its evidence.</strong> Ask it to quote the source for every claim it accepts, then check in code that the quote really exists. This one rule stops the judge from approving claims on vibes.</p></div>
+    <div class="step"><div class="step-n">3</div><p><strong>Label a sample yourself before trusting any score.</strong> Thirty items took me about ten minutes, and it changed how I read every number.</p></div>
+    <div class="step"><div class="step-n">4</div><p><strong>Decide which mistake costs you more.</strong> Missing an invention, or flagging something fair? Tune the meter towards the error you can live with.</p></div>
+    <div class="step"><div class="step-n">5</div><p><strong>Keep both settings, and label your numbers.</strong> A strict gate and a fairer reporting view can live side by side, as long as everyone knows which produced a given figure.</p></div>
+   </div>
   </section>
 
   <section>
@@ -240,6 +254,13 @@ footer a { color: var(--indigo-mid); }
     <li>One human labeller and 30 labelled claims.</li>
     <li>Simple prompt injections only, not sophisticated attacks.</li>
    </ul>
+  </section>
+
+  <section>
+   <p class="label">// Questions worth asking</p>
+   <h2>Both sides of <em>the hiring table</em></h2>
+   <p><strong>If you're applying for roles:</strong> when AI tailors your CV, do you check every line against what you've actually done before you hit submit? Plausible inflation is easy to miss when it sounds like you.</p>
+   <p><strong>If you're recruiting:</strong> with hundreds of applications per role, AI screening is becoming normal. Is anyone checking how strict or lenient that screen is? The same dial applies on your side: too strict and good candidates are filtered out for fair phrasing, too lenient and the inflated ones get through.</p>
   </section>
 
   <section>
