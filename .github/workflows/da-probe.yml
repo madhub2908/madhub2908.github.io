@@ -7,4 +7,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 pipelines/da/probe.py
+      - name: Fetch two months
+        run: time python3 pipelines/da/fetch.py --months 2 --out /tmp/da.jsonl.gz
+      - name: Build aggregates
+        run: python3 pipelines/da/build.py --records /tmp/da.jsonl.gz --out /tmp/out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: da-sample
+          path: /tmp/out
