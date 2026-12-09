@@ -1,0 +1,10 @@
+name: DA API probe
+on:
+  push:
+    branches: [da-probe]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 pipelines/da/probe.py
