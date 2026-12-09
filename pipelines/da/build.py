@@ -18,6 +18,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 BENCHMARK_DAYS = 40
+COST_OUTLIER = 1e9  # a single DA costed at $1bn+ is almost always a data-entry error (e.g. cents typed as dollars)
 
 
 def parse_day(value):
@@ -59,10 +60,13 @@ def main() -> None:
             r["_cost"] = float(r.get("cost")) if r.get("cost") is not None else None
         except (TypeError, ValueError):
             r["_cost"] = None
+        r["_cost_outlier"] = bool(r["_cost"] and r["_cost"] >= COST_OUTLIER)
+        r["_cost_clean"] = 0 if (r["_cost_outlier"] or not r["_cost"]) else r["_cost"]
         try:
             r["_dwellings"] = int(r.get("dwellings") or 0)
         except (TypeError, ValueError):
             r["_dwellings"] = 0
+        r["_dec_month"] = r["_determined"].strftime("%Y-%m") if r["_determined"] else None
 
     valid = [r for r in records if r["_month"]]
     months = sorted({r["_month"] for r in valid})
@@ -73,32 +77,38 @@ def main() -> None:
     monthly = []
     for m in months:
         rows = [r for r in valid if r["_month"] == m]
-        days = [r["_days"] for r in rows if r["_days"] is not None and r["_days"] >= 0]
+        # Processing time is measured by the month a decision was made, so recent months are not biased
+        # towards the quick decisions that happen to be finished already.
+        days = [r["_days"] for r in valid if r["_dec_month"] == m and r["_days"] is not None and r["_days"] >= 0]
         monthly.append({
             "month": m,
             "lodged": len(rows),
             "new_dwellings": sum(r["_dwellings"] for r in rows),
-            "cost_m": round(sum(r["_cost"] or 0 for r in rows) / 1e6, 1),
-            "determined": sum(1 for r in rows if r["_determined"]),
+            "cost_m": round(sum(r["_cost_clean"] for r in rows) / 1e6, 1),
+            "decisions": len(days),
             "median_days": median(days),
         })
 
     # --- Councils (last 12 months) ---
+    decided_recent = [r for r in valid if r["_dec_month"] in last12 and r["_days"] is not None and r["_days"] >= 0]
     by_council = defaultdict(list)
     for r in recent:
         by_council[r.get("council") or "Unknown"].append(r)
+    dec_by_council = defaultdict(list)
+    for r in decided_recent:
+        dec_by_council[r.get("council") or "Unknown"].append(r["_days"])
     councils = []
     for name, rows in by_council.items():
-        days = [r["_days"] for r in rows if r["_days"] is not None and r["_days"] >= 0]
+        days = dec_by_council.get(name, [])
         councils.append({
             "council": name,
             "lodged": len(rows),
             "new_dwellings": sum(r["_dwellings"] for r in rows),
-            "cost_m": round(sum(r["_cost"] or 0 for r in rows) / 1e6, 1),
-            "determined": len(days),
+            "cost_m": round(sum(r["_cost_clean"] for r in rows) / 1e6, 1),
+            "decisions": len(days),
             "median_days": median(days),
             "pct_within_benchmark": pct(sum(1 for d in days if d <= BENCHMARK_DAYS), len(days)),
-            "open": sum(1 for r in rows if not r["_determined"]),
+            "open": sum(1 for r in rows if not r["_determined"] and (r.get("status") or "") not in ("Withdrawn", "Rejected", "Cancelled")),
         })
     councils.sort(key=lambda c: c["lodged"], reverse=True)
 
@@ -119,6 +129,10 @@ def main() -> None:
         {
             "check": "Cost of development recorded as $0 or missing",
             "count": sum(1 for r in records if not r["_cost"]),
+        },
+        {
+            "check": "Cost of development of $1 billion or more (likely entry error, excluded from totals)",
+            "count": sum(1 for r in records if r["_cost_outlier"]),
         },
         {
             "check": "No lodgement date",
@@ -148,14 +162,15 @@ def main() -> None:
         item["pct"] = pct(item["count"], n)
 
     # --- Headline numbers (last 12 months) ---
-    recent_days = [r["_days"] for r in recent if r["_days"] is not None and r["_days"] >= 0]
+    recent_days = [r["_days"] for r in decided_recent]
     headline = {
         "lodged_12m": len(recent),
         "new_dwellings_12m": sum(r["_dwellings"] for r in recent),
-        "cost_bn_12m": round(sum(r["_cost"] or 0 for r in recent) / 1e9, 2),
+        "cost_bn_12m": round(sum(r["_cost_clean"] for r in recent) / 1e9, 2),
+        "decisions_12m": len(recent_days),
         "median_days_12m": median(recent_days),
         "pct_within_benchmark_12m": pct(sum(1 for d in recent_days if d <= BENCHMARK_DAYS), len(recent_days)),
-        "open_12m": sum(1 for r in recent if not r["_determined"]),
+        "open_12m": sum(1 for r in recent if not r["_determined"] and (r.get("status") or "") not in ("Withdrawn", "Rejected", "Cancelled")),
     }
 
     summary = {
@@ -181,18 +196,25 @@ def main() -> None:
         cm[(r["_month"], r.get("council") or "Unknown")].append(r)
     with open(out / "council_month.csv", "w", newline="", encoding="utf-8") as handle:
         writer = csv.writer(handle)
-        writer.writerow(["month", "council", "lodged", "new_dwellings", "cost_of_development", "determined", "median_days_to_determine", "determined_within_40_days"])
-        for (month, council), rows in sorted(cm.items()):
-            days = [r["_days"] for r in rows if r["_days"] is not None and r["_days"] >= 0]
+        writer.writerow(["month", "council", "lodged", "new_dwellings", "cost_of_development_excl_outliers", "decisions", "median_days_to_decision", "decisions_within_40_days"])
+        dec = defaultdict(list)
+        for r in valid:
+            if r["_dec_month"] and r["_days"] is not None and r["_days"] >= 0:
+                dec[(r["_dec_month"], r.get("council") or "Unknown")].append(r["_days"])
+        for key in sorted(set(cm) | set(dec)):
+            month, council = key
+            rows = cm.get(key, [])
+            days = dec.get(key, [])
             writer.writerow([
                 month, council, len(rows), sum(r["_dwellings"] for r in rows),
-                round(sum(r["_cost"] or 0 for r in rows)), len(days), median(days) if days else "",
+                round(sum(r["_cost_clean"] for r in rows)), len(days), median(days) if days else "",
                 sum(1 for d in days if d <= BENCHMARK_DAYS),
             ])
 
     print(json.dumps({k: summary[k] for k in ("records", "window", "headline")}, indent=1))
     print("Data quality:", json.dumps(dq, indent=1))
     print("Top statuses:", summary["statuses"][:10])
+    print("Largest raw costs:", sorted((r["_cost"] or 0 for r in records), reverse=True)[:5])
 
 
 if __name__ == "__main__":
