@@ -1,0 +1,49 @@
+# Refreshes the NSW Development Applications dashboard (da-dashboard.html) every morning.
+# Pulls the last 24 months from the NSW Planning Portal Online DA Data API, runs data quality
+# checks, rebuilds the summary files in data/da/, and commits them so GitHub Pages republishes.
+name: Refresh DA dashboard data
+
+on:
+  schedule:
+    - cron: "0 19 * * *"   # 19:00 UTC = 6am Sydney (AEDT)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["pipelines/da/**", ".github/workflows/da-refresh.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: da-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch 24 months of DAs
+        run: python pipelines/da/fetch.py --months 24 --out /tmp/da_records.jsonl.gz
+
+      - name: Build summaries and data quality checks
+        run: python pipelines/da/build.py --records /tmp/da_records.jsonl.gz --out data/da
+
+      - name: Commit refreshed data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/da
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Refresh DA dashboard data $(date -u +%Y-%m-%d)"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

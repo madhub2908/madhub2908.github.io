@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NSW Development Applications Dashboard — Madhusudan Bhaskar</title>
+<meta name="description" content="A live dashboard of development applications lodged through the NSW Planning Portal: volumes, new homes, decision times by council, and the quality of the public data itself. Refreshed daily from open government data." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=DM+Mono&display=swap" rel="stylesheet" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+ --indigo: #4F46E5; --indigo-dark: #3730A3; --indigo-deep: #1e1b6e; --indigo-light: #EEF2FF; --indigo-mid: #818CF8;
+ --charcoal: #1E1E2E; --grey: #6B7280; --grey-light: #F3F4F6; --white: #FFFFFF; --amber: #B45309; --amber-light: #FEF3C7;
+ --serif: 'DM Serif Display', Georgia, serif; --sans: 'DM Sans', system-ui, sans-serif; --mono: 'DM Mono', monospace;
+}
+body { font-family: var(--sans); background: var(--grey-light); color: var(--charcoal); line-height: 1.6; }
+a { color: var(--indigo); }
+nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; padding: 1rem 2rem; background: rgba(255,255,255,0.95); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(79,70,229,0.12); }
+.nav-logo { font-family: var(--serif); color: var(--indigo-dark); text-decoration: none; }
+.nav-back { font-size: 0.8rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--grey); text-decoration: none; }
+header { background: var(--indigo-deep); color: var(--white); padding: 3.5rem 0 3rem; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 1.5rem; }
+.eyebrow { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--indigo-mid); margin-bottom: 0.8rem; }
+h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.1; margin-bottom: 0.8rem; }
+h1 em { color: var(--indigo-mid); }
+.lede { color: rgba(255,255,255,0.75); max-width: 760px; }
+.stamp { margin-top: 1.2rem; font-family: var(--mono); font-size: 0.75rem; color: rgba(255,255,255,0.6); }
+main { padding: 2rem 0 4rem; }
+.kpis { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; margin-top: -3.2rem; }
+.kpi { background: var(--white); border-radius: 10px; padding: 1.1rem 1.2rem; box-shadow: 0 4px 18px rgba(30,27,110,0.08); }
+.kpi-num { font-family: var(--serif); font-size: 1.9rem; color: var(--indigo-dark); line-height: 1.1; }
+.kpi-label { font-size: 0.78rem; color: var(--grey); margin-top: 0.3rem; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-top: 1.2rem; }
+.card { background: var(--white); border-radius: 10px; padding: 1.4rem 1.5rem; box-shadow: 0 2px 10px rgba(30,27,110,0.05); min-width: 0; }
+.card.wide { grid-column: 1 / -1; }
+.card h2 { font-family: var(--serif); font-weight: 400; font-size: 1.3rem; color: var(--indigo-dark); margin-bottom: 0.2rem; }
+.card .sub { font-size: 0.85rem; color: var(--grey); margin-bottom: 1rem; }
+.chart-box { position: relative; height: 300px; }
+.insight { margin-top: 0.9rem; font-size: 0.88rem; background: var(--indigo-light); border-left: 3px solid var(--indigo); padding: 0.6rem 0.8rem; border-radius: 0 6px 6px 0; }
+.table-tools { display: flex; gap: 0.8rem; align-items: center; margin-bottom: 0.8rem; flex-wrap: wrap; }
+.table-tools input { flex: 1; min-width: 180px; padding: 0.55rem 0.8rem; border: 1px solid #D1D5DB; border-radius: 6px; font: inherit; font-size: 0.9rem; }
+.table-tools .note { font-size: 0.8rem; color: var(--grey); }
+.table-wrap { overflow-x: auto; max-height: 520px; overflow-y: auto; border: 1px solid var(--grey-light); border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; font-size: 0.86rem; }
+th, td { padding: 0.55rem 0.75rem; text-align: right; border-bottom: 1px solid var(--grey-light); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; white-space: normal; min-width: 180px; }
+th { position: sticky; top: 0; background: #FAFAFF; font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--grey); font-weight: 400; cursor: pointer; user-select: none; }
+th.sorted { color: var(--indigo-dark); }
+td.num { font-family: var(--mono); }
+.bar-cell { display: inline-block; height: 8px; background: var(--indigo-mid); border-radius: 4px; vertical-align: middle; margin-left: 6px; }
+.dq-list { display: grid; gap: 0.7rem; }
+.dq-item { display: grid; grid-template-columns: 1fr auto; gap: 1rem; align-items: center; padding: 0.7rem 0.9rem; border-radius: 8px; background: var(--grey-light); }
+.dq-item.flag { background: var(--amber-light); }
+.dq-count { font-family: var(--mono); font-size: 0.9rem; text-align: right; }
+.dq-item.flag .dq-count { color: var(--amber); font-weight: 600; }
+.method { font-size: 0.9rem; color: #374151; }
+.method li { margin: 0 0 0.5rem 1.2rem; }
+.downloads { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 0.8rem; }
+.btn { display: inline-block; padding: 0.6rem 1.1rem; border-radius: 5px; font-size: 0.85rem; font-weight: 600; text-decoration: none; }
+.btn-primary { background: var(--indigo); color: var(--white); }
+.btn-ghost { border: 1px solid rgba(79,70,229,0.35); color: var(--indigo-dark); }
+.error { background: var(--amber-light); color: var(--amber); padding: 1rem; border-radius: 8px; margin-top: 1rem; display: none; }
+footer { text-align: center; font-size: 0.8rem; color: var(--grey); padding: 2rem 1.5rem; }
+@media (max-width: 1000px) { .kpis { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 760px) {
+ nav { padding: 0.9rem 1rem; }
+ .grid { grid-template-columns: 1fr; }
+ .kpis { grid-template-columns: repeat(2, 1fr); margin-top: -2.5rem; }
+ .kpi-num { font-size: 1.5rem; }
+ .chart-box { height: 260px; }
+}
+</style>
+</head>
+<body>
+<nav>
+ <a href="/" class="nav-logo">Madhusudan Bhaskar</a>
+ <a href="/#lab" class="nav-back">← Back to site</a>
+</nav>
+
+<header>
+ <div class="wrap">
+  <p class="eyebrow">// Lab · Public data · Refreshed daily</p>
+  <h1>NSW development applications, <em>at a glance</em></h1>
+  <p class="lede">Every development application lodged through the NSW Planning Portal over the last two years: how many, what's being built, how many new homes are proposed, how long councils take to decide, and how reliable the public data itself is.</p>
+  <p class="stamp" id="stamp">Loading data…</p>
+ </div>
+</header>
+
+<main>
+ <div class="wrap">
+  <div class="kpis" id="kpis"></div>
+  <div class="error" id="error">The data couldn't be loaded right now. Please try again later.</div>
+
+  <div class="grid">
+   <section class="card wide">
+    <h2>Applications lodged and new homes proposed</h2>
+    <p class="sub">Development applications by month of lodgement, with the number of new dwellings they propose.</p>
+    <div class="chart-box"><canvas id="chartMonthly" aria-label="Monthly applications and proposed dwellings"></canvas></div>
+    <p class="insight" id="insightMonthly"></p>
+   </section>
+
+   <section class="card">
+    <h2>How long decisions take</h2>
+    <p class="sub">Median days from lodgement to decision, by the month the decision was made.</p>
+    <div class="chart-box"><canvas id="chartDays" aria-label="Median days to decision"></canvas></div>
+    <p class="insight" id="insightDays"></p>
+   </section>
+
+   <section class="card">
+    <h2>What's being proposed</h2>
+    <p class="sub">Most common development types, last 12 months. One application can have several types.</p>
+    <div class="chart-box"><canvas id="chartTypes" aria-label="Development types"></canvas></div>
+   </section>
+
+   <section class="card wide">
+    <h2>Council by council</h2>
+    <p class="sub">Last 12 months. Lodgements by lodgement month; decision times by decision month. Tap a column heading to sort.</p>
+    <div class="table-tools">
+     <input id="councilSearch" type="search" placeholder="Search for a council, e.g. Hornsby" aria-label="Search councils" />
+     <span class="note" id="councilNote"></span>
+    </div>
+    <div class="table-wrap"><table id="councilTable"></table></div>
+   </section>
+
+   <section class="card">
+    <h2>Where the new homes are</h2>
+    <p class="sub">Suburbs with the most proposed new dwellings, last 12 months.</p>
+    <div class="table-wrap" style="max-height:420px"><table id="suburbTable"></table></div>
+   </section>
+
+   <section class="card">
+    <h2>How good is the data?</h2>
+    <p class="sub">Automated checks run on every refresh, across all records in the window.</p>
+    <div class="dq-list" id="dqList"></div>
+    <p class="insight">Public data is only as useful as it is trustworthy. A handful of applications with a cost of development in the billions can make a state-wide total meaningless, so they're flagged and excluded rather than silently included.</p>
+   </section>
+
+   <section class="card wide method">
+    <h2>How this works</h2>
+    <p class="sub">Method, caveats and the data behind the charts.</p>
+    <ul>
+     <li><strong>Source:</strong> NSW Planning Portal, Online DA Data API, which covers DAs lodged through the Planning Portal. Councils were required to use the Portal from July 2021, so it's the most complete public view of DAs in NSW, but some may be lodged and tracked elsewhere.</li>
+     <li><strong>Pipeline:</strong> a scheduled GitHub Actions job calls the API every morning, pulls the last 24 months of lodgements, runs the data quality checks and rebuilds the summaries this page reads. No servers, no manual steps.</li>
+     <li><strong>Decision time</strong> is days from lodgement to determination. It's measured by decision month so that recent months aren't skewed towards the quick decisions already made. The 40-day mark is shown as a reference point only; statutory timeframes vary by application type.</li>
+     <li><strong>Open applications</strong> exclude those withdrawn, rejected or cancelled.</li>
+     <li><strong>Costs</strong> are as entered by applicants. Values of $1 billion or more are treated as likely entry errors and excluded from totals.</li>
+    </ul>
+    <div class="downloads">
+     <a class="btn btn-primary" href="data/da/council_month.csv" download>Download council × month CSV</a>
+     <a class="btn btn-ghost" href="data/da/summary.json" target="_blank" rel="noopener">View summary JSON</a>
+     <a class="btn btn-ghost" href="https://github.com/madhub2908/madhub2908.github.io/tree/main/pipelines/da" target="_blank" rel="noopener">See the pipeline code</a>
+    </div>
+   </section>
+  </div>
+ </div>
+</main>
+
+<footer>
+ <p id="attribution">Data: NSW Planning Portal, Online DA Data API. © State Government of NSW and NSW Department of Planning, Housing and Infrastructure, licensed under Creative Commons Attribution. This is an independent analysis, not an official NSW Government product.</p>
+ <p style="margin-top:0.5rem"><a href="/">madhubhaskar.info</a></p>
+</footer>
+
+<script>
+(function () {
+  const fmt = new Intl.NumberFormat('en-AU');
+  const monthLabel = (m) => { const [y, mo] = m.split('-'); return new Date(+y, +mo - 1, 1).toLocaleDateString('en-AU', { month: 'short', year: '2-digit' }); };
+  const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+  const INDIGO = css('--indigo'), MID = css('--indigo-mid'), AMBER = '#D97706', GREY = css('--grey');
+  Chart.defaults.font.family = "'DM Sans', system-ui, sans-serif";
+  Chart.defaults.color = GREY;
+
+  fetch('data/da/summary.json', { cache: 'no-store' })
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(render)
+    .catch(() => { document.getElementById('error').style.display = 'block'; document.getElementById('stamp').textContent = ''; });
+
+  function render(d) {
+    const h = d.headline;
+    const updated = new Date(d.generated_at);
+    document.getElementById('stamp').textContent =
+      `Last refreshed ${updated.toLocaleString('en-AU', { dateStyle: 'medium', timeStyle: 'short' })} · ${fmt.format(d.records)} applications · ${monthLabel(d.window.from)} to ${monthLabel(d.window.to)}`;
+
+    const kpis = [
+      [fmt.format(h.lodged_12m), 'applications lodged, last 12 months'],
+      [fmt.format(h.new_dwellings_12m), 'new dwellings proposed'],
+      ['$' + h.cost_bn_12m.toLocaleString('en-AU', { maximumFractionDigits: 1 }) + 'bn', 'estimated cost of development'],
+      [h.median_days_12m != null ? h.median_days_12m + ' days' : '–', 'median time to decision'],
+      [h.pct_within_benchmark_12m != null ? h.pct_within_benchmark_12m + '%' : '–', `decided within ${d.benchmark_days} days`],
+      [fmt.format(h.open_12m), 'still open from the last 12 months'],
+    ];
+    document.getElementById('kpis').innerHTML = kpis.map(([n, l]) => `<div class="kpi"><div class="kpi-num">${n}</div><div class="kpi-label">${l}</div></div>`).join('');
+
+    // Monthly chart (drop the current partial month from the trend line's story, but still show it)
+    const m = d.monthly;
+    new Chart(document.getElementById('chartMonthly'), {
+      data: {
+        labels: m.map((x) => monthLabel(x.month)),
+        datasets: [
+          { type: 'bar', label: 'Applications lodged', data: m.map((x) => x.lodged), backgroundColor: MID, borderRadius: 3, yAxisID: 'y' },
+          { type: 'line', label: 'New dwellings proposed', data: m.map((x) => x.new_dwellings), borderColor: INDIGO, backgroundColor: INDIGO, tension: 0.3, pointRadius: 2, yAxisID: 'y1' },
+        ],
+      },
+      options: {
+        maintainAspectRatio: false, interaction: { mode: 'index', intersect: false },
+        plugins: { legend: { position: 'bottom' } },
+        scales: { y: { beginAtZero: true, title: { display: true, text: 'Applications' } }, y1: { beginAtZero: true, position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: 'Dwellings' } } },
+      },
+    });
+    const full = m.slice(0, -1);
+    if (full.length >= 13) {
+      const last = full[full.length - 1], yearAgo = full[full.length - 13];
+      const chg = Math.round(100 * (last.lodged - yearAgo.lodged) / yearAgo.lodged);
+      document.getElementById('insightMonthly').textContent =
+        `${monthLabel(last.month)} saw ${fmt.format(last.lodged)} applications lodged, ${chg >= 0 ? 'up' : 'down'} ${Math.abs(chg)}% on the same month a year earlier. The latest month is partial.`;
+    } else {
+      document.getElementById('insightMonthly').textContent = 'The latest month is partial and still filling in.';
+    }
+
+    // Days chart
+    const dm = m.filter((x) => x.median_days != null && x.decisions >= 50);
+    new Chart(document.getElementById('chartDays'), {
+      type: 'line',
+      data: {
+        labels: dm.map((x) => monthLabel(x.month)),
+        datasets: [
+          { label: 'Median days to decision', data: dm.map((x) => x.median_days), borderColor: INDIGO, backgroundColor: INDIGO, tension: 0.3, pointRadius: 2 },
+          { label: `${d.benchmark_days}-day reference`, data: dm.map(() => d.benchmark_days), borderColor: AMBER, borderDash: [6, 4], pointRadius: 0 },
+        ],
+      },
+      options: { maintainAspectRatio: false, plugins: { legend: { position: 'bottom' } }, scales: { y: { beginAtZero: true, title: { display: true, text: 'Days' } } } },
+    });
+    if (dm.length) {
+      const lastD = dm[dm.length - 1];
+      document.getElementById('insightDays').textContent =
+        `Across the last 12 months, the median decision took ${h.median_days_12m} days, and ${h.pct_within_benchmark_12m}% of decisions were made within ${d.benchmark_days} days. Note that the data window starts ${monthLabel(d.window.from)}, so very long-running applications lodged before then aren't counted.`;
+    }
+
+    // Types chart
+    const t = d.types.slice(0, 10);
+    new Chart(document.getElementById('chartTypes'), {
+      type: 'bar',
+      data: { labels: t.map((x) => x.type), datasets: [{ label: 'Applications', data: t.map((x) => x.count), backgroundColor: MID, borderRadius: 3 }] },
+      options: { indexAxis: 'y', maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { y: { ticks: { autoSkip: false, callback: function (v) { const l = this.getLabelForValue(v); return l.length > 34 ? l.slice(0, 33) + '…' : l; } } } } },
+    });
+
+    // Council table
+    const cols = [
+      ['council', 'Council', (v) => v],
+      ['lodged', 'Lodged', fmt.format],
+      ['new_dwellings', 'New dwellings', fmt.format],
+      ['decisions', 'Decisions', fmt.format],
+      ['median_days', 'Median days', (v) => (v == null ? '–' : v)],
+      ['pct_within_benchmark', `≤ ${d.benchmark_days} days`, (v) => (v == null ? '–' : v + '%')],
+      ['open', 'Still open', fmt.format],
+    ];
+    let sortKey = 'lodged', sortDir = -1, query = '';
+    const maxLodged = Math.max(...d.councils.map((c) => c.lodged));
+    const table = document.getElementById('councilTable');
+    function drawCouncils() {
+      const rows = d.councils
+        .filter((c) => c.council.toLowerCase().includes(query))
+        .sort((a, b) => {
+          const av = a[sortKey], bv = b[sortKey];
+          if (av == null) return 1; if (bv == null) return -1;
+          return typeof av === 'string' ? sortDir * av.localeCompare(bv) : sortDir * (av - bv);
+        });
+      table.innerHTML =
+        '<thead><tr>' + cols.map(([k, l]) => `<th data-k="${k}" class="${k === sortKey ? 'sorted' : ''}">${l}${k === sortKey ? (sortDir < 0 ? ' ↓' : ' ↑') : ''}</th>`).join('') + '</tr></thead><tbody>' +
+        rows.map((c) => '<tr>' + cols.map(([k, , f], i) => i === 0 ? `<td>${f(c[k])}</td>` : (k === 'lodged' ? `<td class="num">${f(c[k])}<span class="bar-cell" style="width:${Math.round(60 * c.lodged / maxLodged)}px"></span></td>` : `<td class="num">${f(c[k])}</td>`)).join('') + '</tr>').join('') +
+        '</tbody>';
+      document.getElementById('councilNote').textContent = `${rows.length} of ${d.councils.length} councils`;
+      table.querySelectorAll('th').forEach((th) => th.addEventListener('click', () => {
+        const k = th.dataset.k; if (k === sortKey) sortDir = -sortDir; else { sortKey = k; sortDir = k === 'council' ? 1 : -1; } drawCouncils();
+      }));
+    }
+    document.getElementById('councilSearch').addEventListener('input', (e) => { query = e.target.value.trim().toLowerCase(); drawCouncils(); });
+    drawCouncils();
+
+    // Suburbs
+    document.getElementById('suburbTable').innerHTML =
+      '<thead><tr><th>Suburb</th><th>Council</th><th>New dwellings</th></tr></thead><tbody>' +
+      d.suburbs.map((s) => `<tr><td>${s.suburb}</td><td style="text-align:left;white-space:normal">${s.council.replace(/ (City|Shire)? ?Council$/, '')}</td><td class="num">${fmt.format(s.new_dwellings)}</td></tr>`).join('') +
+      '</tbody>';
+
+    // Data quality
+    document.getElementById('dqList').innerHTML = d.data_quality.map((q) =>
+      `<div class="dq-item ${q.count > 0 ? 'flag' : ''}"><span>${q.check}</span><span class="dq-count">${fmt.format(q.count)}<br><small>${q.pct}%</small></span></div>`).join('');
+  }
+})();
+</script>
+</body>
+</html>
