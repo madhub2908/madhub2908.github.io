@@ -104,7 +104,7 @@ footer { text-align: center; font-size: 0.8rem; color: var(--grey); padding: 2re
 
    <section class="card">
     <h2>How long decisions take</h2>
-    <p class="sub">Median days from lodgement to decision, by the month the decision was made.</p>
+    <p class="sub">Median days from lodgement to decision, by the month the decision was made. Starts six months into the data window so early months aren't biased towards quick decisions.</p>
     <div class="chart-box"><canvas id="chartDays" aria-label="Median days to decision"></canvas></div>
     <p class="insight" id="insightDays"></p>
    </section>
@@ -220,7 +220,8 @@ footer { text-align: center; font-size: 0.8rem; color: var(--grey); padding: 2re
     }
 
     // Days chart
-    const dm = m.filter((x) => x.median_days != null && x.decisions >= 50);
+    // Skip the first 6 months: decisions made then can only be on applications lodged inside the window, which biases them fast.
+    const dm = m.slice(6).filter((x) => x.median_days != null && x.decisions >= 50);
     new Chart(document.getElementById('chartDays'), {
       type: 'line',
       data: {
