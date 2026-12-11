@@ -2134,7 +2134,7 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-05,Snowy Monaro Regional Council,25,13,14546881,26,16,17
 2026-05,Snowy Valleys Council,14,5,3382809,9,23,7
 2026-05,Strathfield Municipal Council,14,9,20965671,27,95,7
-2026-05,Sutherland Shire Council,71,98,85988083,75,81,12
+2026-05,Sutherland Shire Council,71,98,85988083,74,81,12
 2026-05,Tamworth Regional Council,34,7,67270553,41,78,14
 2026-05,Temora Shire Council,9,57,15948000,11,13,11
 2026-05,Tenterfield Shire Council,19,9,1843873,13,35,8
@@ -2247,7 +2247,7 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-06,Oberon Council,11,6,4785851,10,36,5
 2026-06,Orange City Council,28,8,9394618,38,36,22
 2026-06,Parkes Shire Council,11,5,2262095,10,34,6
-2026-06,Penrith City Council,81,195,174292463,51,66,18
+2026-06,Penrith City Council,80,195,166045763,50,65,18
 2026-06,Port Macquarie-Hastings Council,104,350,91563495,82,48,31
 2026-06,Port Stephens Council,57,25,34902765,60,28,38
 2026-06,Queanbeyan-Palerang Regional Council,61,33,53643590,50,47,20
@@ -2305,7 +2305,7 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-07,Burwood Council,14,90,77811074,12,54,5
 2026-07,Byron Shire Council,57,31,32347053,48,56,18
 2026-07,Cabonne Shire Council,19,9,5797006,16,18,12
-2026-07,Camden Council,107,270,472121319,63,34,38
+2026-07,Camden Council,106,270,470888643,63,34,38
 2026-07,Campbelltown City Council,85,147,160012343,71,34,44
 2026-07,Canterbury-Bankstown Council,74,344,115912640,69,60,20
 2026-07,Carrathool Shire Council,8,1,1385188,2,31,2
@@ -2449,7 +2449,7 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-08,Cootamundra-Gundagai Regional Council,9,2,5671259,5,46,1
 2026-08,Council of the City of Sydney,159,1196,1332502964,163,32,101
 2026-08,Cowra Shire Council,14,3,6584542,9,27,7
-2026-08,Cumberland Council,60,153,65528642,65,83,6
+2026-08,Cumberland Council,59,153,63589002,65,83,6
 2026-08,Dubbo Regional Council,49,26,16137412,58,39,32
 2026-08,Dungog Shire Council,10,5,1941390,16,42,7
 2026-08,Edward River Council,11,3,8740751,5,17,5
@@ -2475,7 +2475,7 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-08,Ku-ring-gai Council,52,114,75415818,44,73,11
 2026-08,Kyogle Council,4,1,737828,6,32,5
 2026-08,Lachlan Shire Council,4,4,954345,3,99,0
-2026-08,Lake Macquarie City Council,146,269,558225637,127,56,43
+2026-08,Lake Macquarie City Council,148,269,558311936,127,56,43
 2026-08,Lane Cove Municipal Council,19,272,13953143,16,45,7
 2026-08,Leeton Shire Council,13,4,2012082,9,27,7
 2026-08,Lismore City Council,37,19,16439363,27,13,23
@@ -2540,7 +2540,7 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-08,Wollongong City Council,112,130,301915469,84,46,37
 2026-08,Woollahra Municipal Council,76,111,128495631,74,74,18
 2026-08,Yass Valley Council,20,6,7166783,30,78,6
-2026-09,Albury City Council,65,27,38027530,50,66,16
+2026-09,Albury City Council,64,27,37734696,50,66,16
 2026-09,Armidale Regional Council,26,14,11574940,21,21,17
 2026-09,Ballina Shire Council,43,20,93684835,34,58,12
 2026-09,Balranald Shire Council,2,0,35200,4,28,3
@@ -2560,7 +2560,7 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-09,Byron Shire Council,64,62,53798059,76,70,29
 2026-09,Cabonne Shire Council,25,11,7047513,15,16,9
 2026-09,Camden Council,78,76,100085533,101,36,56
-2026-09,Campbelltown City Council,70,144,151781357,87,33,58
+2026-09,Campbelltown City Council,69,144,151781357,87,33,58
 2026-09,Canterbury-Bankstown Council,70,412,166366427,71,65,18
 2026-09,Carrathool Shire Council,3,0,275250,3,75,1
 2026-09,Central Coast Council,211,188,154546780,203,46,95
@@ -2576,7 +2576,7 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-09,Cootamundra-Gundagai Regional Council,11,3,7850058,7,20,5
 2026-09,Council of the City of Sydney,159,360,543572493,157,33,92
 2026-09,Cowra Shire Council,11,3,3296382,11,21,9
-2026-09,Cumberland Council,91,456,232696624,84,75,16
+2026-09,Cumberland Council,92,458,234332240,84,75,16
 2026-09,Dubbo Regional Council,47,27,16435907,62,39,32
 2026-09,Dungog Shire Council,14,8,3491526,11,68,3
 2026-09,Edward River Council,9,1,4846291,10,28,7
@@ -2607,7 +2607,7 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-09,Leeton Shire Council,16,7,11195913,8,34,5
 2026-09,Lismore City Council,34,18,10466995,33,12,26
 2026-09,Lithgow City Council,15,57,18154486,15,70,6
-2026-09,Liverpool City Council,110,192,153713715,79,81,18
+2026-09,Liverpool City Council,109,192,148372395,79,81,18
 2026-09,Liverpool Plains Shire Council,3,0,450000,2,82,1
 2026-09,Lockhart Shire Council,5,1,307154,5,15,4
 2026-09,Maitland City Council,86,41,64487136,81,28,49
@@ -2641,8 +2641,8 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-09,Snowy Monaro Regional Council,28,27,15279897,24,19,19
 2026-09,Snowy Valleys Council,10,2,1072329,15,42,7
 2026-09,Strathfield Municipal Council,18,9,44114269,12,48,5
-2026-09,Sutherland Shire Council,103,183,111346493,83,83,3
-2026-09,Tamworth Regional Council,54,22,71365898,55,39,28
+2026-09,Sutherland Shire Council,104,184,111621493,83,83,3
+2026-09,Tamworth Regional Council,53,22,71283398,55,39,28
 2026-09,Temora Shire Council,15,3,2286467,25,7,25
 2026-09,Tenterfield Shire Council,26,9,3533390,26,38,14
 2026-09,The Council of the Municipality of Hunters Hill,18,12,23631068,15,77,5
@@ -2687,7 +2687,7 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-10,Burwood Council,15,95,257316741,13,63,5
 2026-10,Byron Shire Council,51,40,23711229,70,53,32
 2026-10,Cabonne Shire Council,11,6,4729630,5,30,3
-2026-10,Camden Council,95,80,142658341,86,33,49
+2026-10,Camden Council,94,80,142658341,86,33,49
 2026-10,Campbelltown City Council,104,83,656021930,87,28,60
 2026-10,Canterbury-Bankstown Council,79,705,187242583,64,56,20
 2026-10,Carrathool Shire Council,4,0,992700,8,96,2
@@ -2754,7 +2754,7 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-10,North Sydney Council,39,292,92584343,23,71,6
 2026-10,Northern Beaches Council,142,281,190706279,163,54,52
 2026-10,Oberon Council,10,6,2495172,12,72,5
-2026-10,Orange City Council,37,18,19960194,30,24,18
+2026-10,Orange City Council,37,18,19960194,29,23,18
 2026-10,Parkes Shire Council,10,2,970301,14,34,10
 2026-10,Penrith City Council,80,165,506072931,70,64,23
 2026-10,Port Macquarie-Hastings Council,79,328,94201226,110,62,36
@@ -2763,7 +2763,7 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-10,Randwick City Council,67,424,99731755,69,43,33
 2026-10,Richmond Valley Council,30,11,5916754,23,30,13
 2026-10,Ryde City Council,29,302,323138844,38,56,7
-2026-10,Shellharbour City Council,55,63,32117781,74,40,37
+2026-10,Shellharbour City Council,55,63,32117781,73,41,36
 2026-10,Shoalhaven City Council,111,118,65990118,104,62,28
 2026-10,Singleton Council,25,6,17367706,26,51,8
 2026-10,Snowy Monaro Regional Council,31,69,28216992,32,18,21
@@ -2799,8 +2799,8 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-11,Armidale Regional Council,13,10,6961522,13,46,6
 2026-11,Ballina Shire Council,35,15,29576366,27,43,12
 2026-11,Balranald Shire Council,2,0,53385,1,0,1
-2026-11,Bathurst Regional Council,26,16,7953993,25,42,12
-2026-11,Bayside Council,47,134,90670612,52,70,12
+2026-11,Bathurst Regional Council,26,16,7953993,24,41,12
+2026-11,Bayside Council,47,134,90670612,53,70,12
 2026-11,Bega Valley Shire Council,39,16,25328531,35,35,20
 2026-11,Bellingen Shire Council,9,6,2952121,7,31,4
 2026-11,Berrigan Shire Council,9,4,1325882,6,22,6
@@ -2815,15 +2815,15 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-11,Burwood Council,14,108,17698560,13,35,8
 2026-11,Byron Shire Council,75,54,42914093,62,52,27
 2026-11,Cabonne Shire Council,17,5,4800182,14,39,7
-2026-11,Camden Council,94,296,108147167,82,23,61
-2026-11,Campbelltown City Council,57,123,159595755,78,27,50
+2026-11,Camden Council,95,296,114519825,82,23,61
+2026-11,Campbelltown City Council,58,123,192363428,78,27,50
 2026-11,Canterbury-Bankstown Council,65,149,46054676,87,56,27
 2026-11,Carrathool Shire Council,1,0,219450,2,24,2
-2026-11,Central Coast Council,156,144,121294408,184,46,87
+2026-11,Central Coast Council,157,146,122176880,187,46,89
 2026-11,Central Darling Shire Council,0,0,0,2,30,2
 2026-11,Cessnock City Council,71,44,31538108,68,26,48
-2026-11,City of Canada Bay Council,31,33,23416335,28,62,10
-2026-11,City of Parramatta Council,89,1417,1302990700,51,49,21
+2026-11,City of Canada Bay Council,31,33,23416335,27,48,10
+2026-11,City of Parramatta Council,89,1417,1302990700,52,49,21
 2026-11,Clarence Valley Council,58,23,22395786,40,33,21
 2026-11,Cobar Shire Council,2,0,444482,0,,0
 2026-11,Coffs Harbour City Council,72,209,59565825,67,21,50
@@ -2832,7 +2832,7 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-11,Cootamundra-Gundagai Regional Council,10,1,1063835,21,31,13
 2026-11,Council of the City of Sydney,151,1740,780063862,139,37,74
 2026-11,Cowra Shire Council,14,5,1824169,4,16,3
-2026-11,Cumberland Council,67,398,57943173,59,73,11
+2026-11,Cumberland Council,68,399,58731153,60,74,11
 2026-11,Dubbo Regional Council,66,36,22255898,56,26,43
 2026-11,Dungog Shire Council,13,6,4992405,15,57,5
 2026-11,Edward River Council,10,1,1567167,7,13,6
@@ -2857,7 +2857,7 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-11,Kempsey Shire Council,26,15,10299594,13,80,2
 2026-11,Ku-ring-gai Council,48,117,208468214,48,69,13
 2026-11,Kyogle Council,4,1,2088967,6,42,2
-2026-11,Lachlan Shire Council,3,1,4727390,1,202,0
+2026-11,Lachlan Shire Council,3,1,4727390,2,106,1
 2026-11,Lake Macquarie City Council,178,171,116717821,169,78,41
 2026-11,Lane Cove Municipal Council,8,7,12907218,10,46,5
 2026-11,Leeton Shire Council,6,6,412100,10,34,7
@@ -2873,17 +2873,17 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-11,Mosman Municipal Council,22,68,59696827,22,80,5
 2026-11,Murray River Council,33,17,13073680,25,21,19
 2026-11,Murrumbidgee Council,7,3,10596000,6,50,1
-2026-11,Muswellbrook Shire Council,17,35,27865548,20,65,7
+2026-11,Muswellbrook Shire Council,17,35,27865548,21,68,7
 2026-11,Nambucca Valley Council,30,19,23412959,25,30,13
 2026-11,Narrabri Shire Council,8,1,2177358,6,29,6
 2026-11,Narrandera Shire Council,6,1,267396,5,4,4
 2026-11,Narromine Shire Council,5,0,1533602,6,2,5
 2026-11,Newcastle City Council,93,415,282256740,87,47,41
 2026-11,North Sydney Council,35,57,67741770,43,70,15
-2026-11,Northern Beaches Council,62,78,75121667,128,49,49
+2026-11,Northern Beaches Council,62,78,75121667,129,49,49
 2026-11,Oberon Council,5,5,2128253,11,96,1
-2026-11,Orange City Council,40,21,67601554,30,37,16
-2026-11,Parkes Shire Council,12,2,2003337,14,32,9
+2026-11,Orange City Council,40,21,67601554,28,36,16
+2026-11,Parkes Shire Council,12,2,2003337,15,33,10
 2026-11,Penrith City Council,76,228,166516818,54,55,19
 2026-11,Port Macquarie-Hastings Council,81,49,33682998,83,50,32
 2026-11,Port Stephens Council,80,48,95246520,59,23,41
@@ -2897,14 +2897,14 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-11,Snowy Monaro Regional Council,27,10,10942697,20,19,17
 2026-11,Snowy Valleys Council,4,2,1064976,8,33,4
 2026-11,Strathfield Municipal Council,28,175,96807517,22,87,3
-2026-11,Sutherland Shire Council,106,118,200834623,108,78,15
+2026-11,Sutherland Shire Council,106,118,200834623,109,79,15
 2026-11,Tamworth Regional Council,49,37,56838722,34,54,13
 2026-11,Temora Shire Council,6,0,767871,3,6,3
 2026-11,Tenterfield Shire Council,20,8,2663321,22,45,10
 2026-11,The Council of the Municipality of Hunters Hill,16,10,13248062,16,114,4
 2026-11,The Council of the Municipality of Kiama,20,116,14751917,21,67,6
 2026-11,The Council of the Shire of Hornsby,53,107,76790962,39,59,11
-2026-11,The Hills Shire Council,112,294,119352024,97,38,50
+2026-11,The Hills Shire Council,111,294,119352024,97,38,50
 2026-11,Tweed Shire Council,95,42,66210811,98,132,10
 2026-11,Upper Hunter Shire Council,15,5,20157574,12,44,6
 2026-11,Upper Lachlan Shire Council,8,7,3285437,10,53,4
@@ -2923,125 +2923,126 @@ month,council,lodged,new_dwellings,cost_of_development_excl_outliers,decisions,m
 2026-11,Wollongong City Council,68,97,97563443,90,51,31
 2026-11,Woollahra Municipal Council,84,176,355103538,80,54,24
 2026-11,Yass Valley Council,28,253,33133199,24,50,12
-2026-12,Albury City Council,20,8,7384165,10,81,3
+2026-12,Albury City Council,22,8,7720999,10,81,3
 2026-12,Armidale Regional Council,4,3,3447736,5,90,1
-2026-12,Ballina Shire Council,13,9,5438473,7,34,4
+2026-12,Ballina Shire Council,13,9,5438473,8,40,4
 2026-12,Balranald Shire Council,0,0,0,1,14,1
-2026-12,Bathurst Regional Council,10,3,1491500,11,43,5
-2026-12,Bayside Council,14,28,13285235,18,64,5
+2026-12,Bathurst Regional Council,13,4,1597500,13,43,6
+2026-12,Bayside Council,15,28,13305235,20,64,5
 2026-12,Bega Valley Shire Council,7,4,7198214,14,47,6
 2026-12,Bellingen Shire Council,0,0,0,1,36,1
 2026-12,Berrigan Shire Council,3,0,9407208,3,0,3
-2026-12,Blacktown City Council,25,20,69939824,27,98,7
+2026-12,Blacktown City Council,29,24,72068883,34,93,8
 2026-12,Bland Shire Council,1,1,726000,3,30,2
-2026-12,Blayney Shire Council,2,2,947501,5,54,2
-2026-12,Blue Mountains City Council,12,5,3153092,19,64,7
+2026-12,Blayney Shire Council,3,2,15947501,6,44,3
+2026-12,Blue Mountains City Council,16,7,4668428,21,64,7
 2026-12,Bogan Shire Council,1,0,220000,1,14,1
 2026-12,Brewarrina Shire Council,0,0,0,2,36,1
 2026-12,Broken Hill City Council,1,0,55000,2,16,2
 2026-12,Burwood Council,3,51,25867708,2,40,1
-2026-12,Byron Shire Council,15,15,16432827,9,78,2
-2026-12,Cabonne Shire Council,13,10,4969060,6,34,3
-2026-12,Camden Council,22,15,17476123,19,16,16
-2026-12,Campbelltown City Council,16,19,11040669,8,29,6
-2026-12,Canterbury-Bankstown Council,18,158,42119196,12,28,8
-2026-12,Carrathool Shire Council,1,1,300000,3,28,2
-2026-12,Central Coast Council,43,26,11574128,19,21,15
-2026-12,Cessnock City Council,23,13,21729371,27,39,14
-2026-12,City of Canada Bay Council,6,3,5065300,10,50,5
-2026-12,City of Parramatta Council,20,552,33721283,13,43,6
-2026-12,Clarence Valley Council,12,3,1513645,9,42,4
+2026-12,Byron Shire Council,24,20,19801499,11,69,3
+2026-12,Cabonne Shire Council,13,10,4969060,8,24,5
+2026-12,Camden Council,31,16,61845674,25,18,18
+2026-12,Campbelltown City Council,22,20,417008660,11,33,8
+2026-12,Canterbury-Bankstown Council,19,158,42469196,13,35,8
+2026-12,Carrathool Shire Council,2,1,432681,4,41,2
+2026-12,Central Coast Council,59,38,19208829,30,20,23
+2026-12,Cessnock City Council,27,14,35932894,30,38,16
+2026-12,City of Canada Bay Council,7,3,5075300,12,50,6
+2026-12,City of Parramatta Council,23,554,36957041,16,44,7
+2026-12,Clarence Valley Council,13,4,2069135,9,42,4
 2026-12,Cobar Shire Council,1,1,600427,2,26,1
-2026-12,Coffs Harbour City Council,26,15,10337331,28,18,21
-2026-12,Coolamon Shire Council,1,1,321200,2,19,2
+2026-12,Coffs Harbour City Council,28,16,11955941,35,15,26
+2026-12,Coolamon Shire Council,2,2,654940,3,24,3
 2026-12,Cootamundra-Gundagai Regional Council,3,1,699855,4,26,3
-2026-12,Council of the City of Sydney,50,75,190282721,32,34,21
-2026-12,Cowra Shire Council,8,2,8216081,2,264,1
-2026-12,Cumberland Council,22,173,45503644,12,69,2
-2026-12,Dubbo Regional Council,10,6,12385632,24,26,20
+2026-12,Council of the City of Sydney,62,189,198247779,40,34,26
+2026-12,Cowra Shire Council,8,2,8216081,4,27,3
+2026-12,Cumberland Council,25,173,50444143,16,72,2
+2026-12,Dubbo Regional Council,13,7,13086067,25,27,20
 2026-12,Dungog Shire Council,11,6,3511665,3,17,3
 2026-12,Edward River Council,6,2,1275450,3,25,2
-2026-12,Eurobodalla Shire Council,15,7,3390026,13,15,9
-2026-12,Fairfield City Council,5,3,1866615,11,83,2
-2026-12,Federation Council,2,0,165715,3,14,3
+2026-12,Eurobodalla Shire Council,17,9,4364626,18,18,11
+2026-12,Fairfield City Council,6,3,2122915,13,83,3
+2026-12,Federation Council,3,0,319715,3,14,3
 2026-12,Forbes Shire Council,2,0,78300,6,60,1
-2026-12,Georges River Council,9,11,10535077,6,42,2
+2026-12,Georges River Council,10,12,10943177,8,38,4
 2026-12,Gilgandra Shire Council,1,1,644261,2,13,2
-2026-12,Glen Innes Severn Shire Council,0,0,0,1,30,1
-2026-12,Goulburn Mulwaree Council,2,7,6765706,8,82,2
+2026-12,Glen Innes Severn Shire Council,1,0,62904,2,22,2
+2026-12,Goulburn Mulwaree Council,2,7,6765706,11,62,3
 2026-12,Greater Hume Shire Council,5,1,497192,7,20,6
-2026-12,Griffith City Council,14,3,19554863,8,26,7
+2026-12,Griffith City Council,16,5,20840663,11,26,8
 2026-12,Gunnedah Shire Council,0,0,0,3,76,0
-2026-12,Gwydir Shire Council,0,0,0,2,104,1
-2026-12,Hawkesbury City Council,3,3,146323889,12,49,5
-2026-12,Hay Shire Council,1,0,6500,0,,0
-2026-12,Hilltops Council,5,1,1005431,6,32,5
-2026-12,Inner West Council,21,14,25604473,29,33,16
-2026-12,Inverell Shire Council,5,7,4074430,0,,0
+2026-12,Gwydir Shire Council,1,1,280524,4,42,2
+2026-12,Hawkesbury City Council,3,3,146323889,13,50,5
+2026-12,Hay Shire Council,2,0,15000,0,,0
+2026-12,Hilltops Council,6,1,1050431,9,26,8
+2026-12,Inner West Council,24,15,26293573,36,40,18
+2026-12,Inverell Shire Council,8,11,6150120,0,,0
 2026-12,Junee Shire Council,2,0,248920,2,26,2
-2026-12,Kempsey Shire Council,11,2,31189969,2,174,0
-2026-12,Ku-ring-gai Council,15,22,30328702,5,46,2
-2026-12,Kyogle Council,3,1,1039056,6,84,3
-2026-12,Lake Macquarie City Council,63,45,105531786,62,75,21
-2026-12,Lane Cove Municipal Council,3,48,93084629,3,19,2
-2026-12,Leeton Shire Council,3,2,1976662,1,14,1
-2026-12,Lismore City Council,15,6,29056207,8,10,8
-2026-12,Lithgow City Council,7,3,3630014,5,89,1
-2026-12,Liverpool City Council,16,106,59629030,17,59,5
+2026-12,Kempsey Shire Council,12,2,31189969,2,174,0
+2026-12,Ku-ring-gai Council,18,24,36000572,7,42,3
+2026-12,Kyogle Council,5,3,1780756,6,84,3
+2026-12,Lachlan Shire Council,0,0,0,1,37,1
+2026-12,Lake Macquarie City Council,72,52,108913329,72,80,24
+2026-12,Lane Cove Municipal Council,5,49,93103129,3,19,2
+2026-12,Leeton Shire Council,4,2,2004662,1,14,1
+2026-12,Lismore City Council,17,7,29727707,13,8,12
+2026-12,Lithgow City Council,7,3,3630014,6,82,2
+2026-12,Liverpool City Council,22,115,66714907,21,69,6
 2026-12,Liverpool Plains Shire Council,2,1,340000,3,49,1
-2026-12,Lockhart Shire Council,2,2,180000,3,18,2
-2026-12,Maitland City Council,39,25,14171465,19,37,10
-2026-12,Mid-Coast Council,42,22,17946238,37,31,23
+2026-12,Lockhart Shire Council,2,2,180000,4,16,3
+2026-12,Maitland City Council,48,32,22619308,30,40,15
+2026-12,Mid-Coast Council,44,23,18468788,39,26,25
 2026-12,Mid-Western Regional Council,4,0,138295,6,32,6
-2026-12,Moree Plains Shire Council,4,0,119577,4,8,4
-2026-12,Mosman Municipal Council,4,12,8459593,6,68,2
-2026-12,Murray River Council,8,2,1710602,14,11,12
-2026-12,Murrumbidgee Council,3,0,5912910,1,18,1
-2026-12,Muswellbrook Shire Council,4,0,6704228,6,40,3
-2026-12,Nambucca Valley Council,15,12,8258799,10,38,9
-2026-12,Narrabri Shire Council,2,0,1417690,1,23,1
-2026-12,Narrandera Shire Council,1,0,2233000,0,,0
+2026-12,Moree Plains Shire Council,6,0,780010,4,8,4
+2026-12,Mosman Municipal Council,4,12,8459593,7,74,2
+2026-12,Murray River Council,10,3,2166095,14,11,12
+2026-12,Murrumbidgee Council,3,0,5912910,3,18,3
+2026-12,Muswellbrook Shire Council,6,0,6824128,7,32,4
+2026-12,Nambucca Valley Council,15,12,8258799,12,38,11
+2026-12,Narrabri Shire Council,2,0,1417690,2,29,2
+2026-12,Narrandera Shire Council,2,0,2282500,1,7,1
 2026-12,Narromine Shire Council,1,0,12490,2,36,1
-2026-12,Newcastle City Council,61,482,222746470,28,32,17
-2026-12,North Sydney Council,13,52,71838254,6,100,1
-2026-12,Northern Beaches Council,11,11,14535083,0,,0
+2026-12,Newcastle City Council,68,487,225867329,31,34,18
+2026-12,North Sydney Council,14,53,72188254,10,76,3
+2026-12,Northern Beaches Council,15,13,15811900,1,44,0
 2026-12,Oberon Council,2,1,132000,1,51,0
-2026-12,Orange City Council,11,24,10215637,17,45,8
+2026-12,Orange City Council,13,25,10834317,21,46,9
 2026-12,Parkes Shire Council,3,3,1420455,1,39,1
-2026-12,Penrith City Council,21,50,44988488,13,43,5
-2026-12,Port Macquarie-Hastings Council,9,11,5127663,24,73,7
-2026-12,Port Stephens Council,20,21,9269020,22,22,17
-2026-12,Queanbeyan-Palerang Regional Council,11,6,2955584,11,23,6
-2026-12,Randwick City Council,12,10,19065896,2,11,2
+2026-12,Penrith City Council,28,53,68045500,21,43,9
+2026-12,Port Macquarie-Hastings Council,14,15,6514599,30,70,9
+2026-12,Port Stephens Council,22,22,9425892,25,23,18
+2026-12,Queanbeyan-Palerang Regional Council,13,6,3121959,14,33,7
+2026-12,Randwick City Council,21,36,40490307,2,11,2
 2026-12,Richmond Valley Council,8,6,3782735,5,43,1
 2026-12,Ryde City Council,6,6,8005723,11,40,6
-2026-12,Shellharbour City Council,12,11,11154189,17,22,11
-2026-12,Shoalhaven City Council,24,32,18981404,48,56,11
+2026-12,Shellharbour City Council,13,12,11566394,22,32,15
+2026-12,Shoalhaven City Council,27,35,20935887,50,56,12
 2026-12,Singleton Council,6,62,1604243,13,78,4
-2026-12,Snowy Monaro Regional Council,4,2,2718954,11,19,11
-2026-12,Snowy Valleys Council,5,2,487950,4,74,1
-2026-12,Strathfield Municipal Council,1,1,2998100,7,28,5
-2026-12,Sutherland Shire Council,16,13,15242872,21,63,5
-2026-12,Tamworth Regional Council,8,1,33110060,14,40,7
+2026-12,Snowy Monaro Regional Council,5,2,4148954,12,19,12
+2026-12,Snowy Valleys Council,5,2,487950,6,52,3
+2026-12,Strathfield Municipal Council,1,1,2998100,9,28,6
+2026-12,Sutherland Shire Council,18,14,15509218,24,71,5
+2026-12,Tamworth Regional Council,9,1,33192560,18,40,9
 2026-12,Temora Shire Council,5,1,787449,7,0,7
-2026-12,Tenterfield Shire Council,3,0,81000,5,24,4
-2026-12,The Council of the Municipality of Hunters Hill,7,3,4178116,6,118,1
+2026-12,Tenterfield Shire Council,3,0,81000,6,26,5
+2026-12,The Council of the Municipality of Hunters Hill,7,3,4178116,8,118,1
 2026-12,The Council of the Municipality of Kiama,4,2,1902753,9,50,4
-2026-12,The Council of the Shire of Hornsby,18,10,11811290,23,49,9
-2026-12,The Hills Shire Council,43,51,115838557,28,60,9
-2026-12,Tweed Shire Council,23,13,9934407,51,128,5
+2026-12,The Council of the Shire of Hornsby,24,12,12508535,25,51,9
+2026-12,The Hills Shire Council,49,61,121257648,32,55,11
+2026-12,Tweed Shire Council,28,16,17899803,60,126,5
 2026-12,Upper Hunter Shire Council,3,2,661160,1,37,1
 2026-12,Upper Lachlan Shire Council,7,6,4681756,4,48,1
 2026-12,Uralla Shire Council,4,52,5044990,3,12,2
-2026-12,Wagga Wagga City Council,15,12,25993406,11,36,6
+2026-12,Wagga Wagga City Council,15,12,25993406,12,42,6
 2026-12,Walcha Council,0,0,0,2,20,2
 2026-12,Warrumbungle Shire Council,1,0,25000,2,60,0
-2026-12,Waverley Council,31,36,24629985,13,37,7
+2026-12,Waverley Council,33,38,26340396,17,52,7
 2026-12,Weddin Shire Council,2,0,448310,0,,0
-2026-12,Wentworth Shire Council,5,2,2782450,5,21,5
-2026-12,Willoughby City Council,4,3,2757873,4,29,3
-2026-12,Wingecarribee Shire Council,15,10,13283911,7,33,5
-2026-12,Wollondilly Shire Council,17,9,5669842,26,26,15
-2026-12,Wollongong City Council,31,21,20293500,24,50,9
-2026-12,Woollahra Municipal Council,33,21,29260455,4,59,0
-2026-12,Yass Valley Council,5,2,2239557,5,39,3
+2026-12,Wentworth Shire Council,7,2,2795650,10,26,9
+2026-12,Willoughby City Council,6,3,8262892,6,32,4
+2026-12,Wingecarribee Shire Council,20,13,15293447,12,27,9
+2026-12,Wollondilly Shire Council,19,10,6284338,29,26,16
+2026-12,Wollongong City Council,37,25,21640000,29,55,10
+2026-12,Woollahra Municipal Council,36,22,29686380,6,48,1
+2026-12,Yass Valley Council,9,6,4986041,6,36,4
