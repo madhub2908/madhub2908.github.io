@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-13T08:06+00:00",
- "as_of": "2026-12-13",
+ "generated_at": "2026-12-14T08:43+00:00",
+ "as_of": "2026-12-14",
  "window": {
   "from": "2025-01",
   "to": "2026-12"
  },
- "records": 108722,
+ "records": 108723,
  "benchmark_days": 40,
  "headline": {
-  "lodged_12m": 52951,
-  "new_dwellings_12m": 111093,
+  "lodged_12m": 52952,
+  "new_dwellings_12m": 111094,
   "cost_bn_12m": 84.31,
   "decisions_12m": 50731,
   "median_days_12m": 50,
@@ -203,9 +203,9 @@
   },
   {
    "month": "2026-12",
-   "lodged": 1804,
-   "new_dwellings": 3303,
-   "cost_m": 2953.9,
+   "lodged": 1805,
+   "new_dwellings": 3304,
+   "cost_m": 2954.2,
    "decisions": 1737,
    "median_days": 41
   }
@@ -403,9 +403,9 @@
   },
   {
    "council": "Cumberland Council",
-   "lodged": 841,
-   "new_dwellings": 4216,
-   "cost_m": 1834.9,
+   "lodged": 842,
+   "new_dwellings": 4217,
+   "cost_m": 1835.2,
    "decisions": 731,
    "median_days": 78,
    "pct_within_benchmark": 14.6,
@@ -1495,15 +1495,15 @@
  "types": [
   {
    "type": "Erection of a new structure",
-   "count": 28805
+   "count": 28806
   },
   {
    "type": "Dwelling house",
-   "count": 21446
+   "count": 21447
   },
   {
    "type": "Alterations or additions to an existing building or structure",
-   "count": 17642
+   "count": 17643
   },
   {
    "type": "Residential Accommodation",
@@ -1545,19 +1545,19 @@
  "statuses": [
   {
    "status": "Determined",
-   "count": 40031
+   "count": 40030
   },
   {
    "status": "Under Assessment",
-   "count": 7229
+   "count": 7234
   },
   {
    "status": "Additional Information Requested",
-   "count": 2835
+   "count": 2831
   },
   {
    "status": "Withdrawn",
-   "count": 2114
+   "count": 2115
   },
   {
    "status": "Rejected",
