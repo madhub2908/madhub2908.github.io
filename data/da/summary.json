@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-18T22:55+00:00",
- "as_of": "2026-12-18",
+ "generated_at": "2026-12-19T22:10+00:00",
+ "as_of": "2026-12-19",
  "window": {
   "from": "2025-01",
   "to": "2026-12"
  },
- "records": 109928,
+ "records": 109936,
  "benchmark_days": 40,
  "headline": {
-  "lodged_12m": 54157,
-  "new_dwellings_12m": 113568,
-  "cost_bn_12m": 86.05,
-  "decisions_12m": 52117,
+  "lodged_12m": 54165,
+  "new_dwellings_12m": 113573,
+  "cost_bn_12m": 86.06,
+  "decisions_12m": 52119,
   "median_days_12m": 50,
   "pct_within_benchmark_12m": 41.4,
-  "open_12m": 9720
+  "open_12m": 9725
  },
  "monthly": [
   {
@@ -203,10 +203,10 @@
   },
   {
    "month": "2026-12",
-   "lodged": 3030,
-   "new_dwellings": 5848,
-   "cost_m": 4712.6,
-   "decisions": 3125,
+   "lodged": 3038,
+   "new_dwellings": 5853,
+   "cost_m": 4718.8,
+   "decisions": 3127,
    "median_days": 44
   }
  ],
@@ -219,7 +219,7 @@
    "decisions": 1989,
    "median_days": 58,
    "pct_within_benchmark": 38.9,
-   "open": 429
+   "open": 428
   },
   {
    "council": "Lake Macquarie City Council",
@@ -243,23 +243,23 @@
   },
   {
    "council": "Inner West Council",
-   "lodged": 1424,
-   "new_dwellings": 2597,
-   "cost_m": 1545.3,
+   "lodged": 1431,
+   "new_dwellings": 2602,
+   "cost_m": 1551.5,
    "decisions": 1479,
    "median_days": 64,
    "pct_within_benchmark": 32.3,
-   "open": 222
+   "open": 229
   },
   {
    "council": "Newcastle City Council",
-   "lodged": 1414,
+   "lodged": 1415,
    "new_dwellings": 3979,
    "cost_m": 1778.5,
    "decisions": 1294,
    "median_days": 36,
    "pct_within_benchmark": 52.7,
-   "open": 207
+   "open": 208
   },
   {
    "council": "Northern Beaches Council",
@@ -286,10 +286,10 @@
    "lodged": 1178,
    "new_dwellings": 1096,
    "cost_m": 1150.7,
-   "decisions": 1156,
+   "decisions": 1157,
    "median_days": 29,
    "pct_within_benchmark": 61.9,
-   "open": 151
+   "open": 150
   },
   {
    "council": "Shoalhaven City Council",
@@ -616,10 +616,10 @@
    "lodged": 552,
    "new_dwellings": 3106,
    "cost_m": 1435.3,
-   "decisions": 569,
+   "decisions": 570,
    "median_days": 65,
    "pct_within_benchmark": 30.4,
-   "open": 102
+   "open": 101
   },
   {
    "council": "Ku-ring-gai Council",
@@ -1495,23 +1495,23 @@
  "types": [
   {
    "type": "Erection of a new structure",
-   "count": 29450
+   "count": 29452
   },
   {
    "type": "Dwelling house",
-   "count": 21957
+   "count": 21961
   },
   {
    "type": "Alterations or additions to an existing building or structure",
-   "count": 18055
+   "count": 18063
   },
   {
    "type": "Residential Accommodation",
-   "count": 7733
+   "count": 7735
   },
   {
    "type": "Demolition",
-   "count": 7603
+   "count": 7606
   },
   {
    "type": "Subdivision",
@@ -1539,25 +1539,25 @@
   },
   {
    "type": "Garage, carport or carparking space",
-   "count": 1828
+   "count": 1830
   }
  ],
  "statuses": [
   {
    "status": "Determined",
-   "count": 41389
+   "count": 41391
   },
   {
    "status": "Under Assessment",
-   "count": 6988
+   "count": 7018
   },
   {
    "status": "Additional Information Requested",
-   "count": 2833
+   "count": 2815
   },
   {
    "status": "Withdrawn",
-   "count": 2188
+   "count": 2189
   },
   {
    "status": "Rejected",
@@ -1573,7 +1573,7 @@
   },
   {
    "status": "On Exhibition",
-   "count": 40
+   "count": 33
   },
   {
    "status": "Operational consent requested",
