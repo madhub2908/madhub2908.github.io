@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T22:10+00:00",
- "as_of": "2026-12-19",
+ "generated_at": "2026-12-20T22:25+00:00",
+ "as_of": "2026-12-20",
  "window": {
   "from": "2025-01",
   "to": "2026-12"
@@ -14,7 +14,7 @@
   "decisions_12m": 52119,
   "median_days_12m": 50,
   "pct_within_benchmark_12m": 41.4,
-  "open_12m": 9725
+  "open_12m": 9723
  },
  "monthly": [
   {
@@ -309,7 +309,7 @@
    "decisions": 1028,
    "median_days": 50,
    "pct_within_benchmark": 39.1,
-   "open": 231
+   "open": 229
   },
   {
    "council": "Mid-Coast Council",
@@ -1549,15 +1549,15 @@
   },
   {
    "status": "Under Assessment",
-   "count": 7018
+   "count": 7029
   },
   {
    "status": "Additional Information Requested",
-   "count": 2815
+   "count": 2802
   },
   {
    "status": "Withdrawn",
-   "count": 2189
+   "count": 2191
   },
   {
    "status": "Rejected",
