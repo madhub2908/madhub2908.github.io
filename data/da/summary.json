@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-20T22:25+00:00",
- "as_of": "2026-12-20",
+ "generated_at": "2026-12-22T01:25+00:00",
+ "as_of": "2026-12-22",
  "window": {
   "from": "2025-01",
   "to": "2026-12"
  },
- "records": 109936,
+ "records": 110170,
  "benchmark_days": 40,
  "headline": {
-  "lodged_12m": 54165,
-  "new_dwellings_12m": 113573,
-  "cost_bn_12m": 86.06,
-  "decisions_12m": 52119,
+  "lodged_12m": 54399,
+  "new_dwellings_12m": 114150,
+  "cost_bn_12m": 86.69,
+  "decisions_12m": 52370,
   "median_days_12m": 50,
   "pct_within_benchmark_12m": 41.4,
-  "open_12m": 9723
+  "open_12m": 9695
  },
  "monthly": [
   {
@@ -134,7 +134,7 @@
    "lodged": 5060,
    "new_dwellings": 9654,
    "cost_m": 7946.7,
-   "decisions": 4845,
+   "decisions": 4844,
    "median_days": 51
   },
   {
@@ -179,107 +179,107 @@
   },
   {
    "month": "2026-09",
-   "lodged": 5163,
-   "new_dwellings": 13412,
-   "cost_m": 9262.5,
+   "lodged": 5161,
+   "new_dwellings": 13409,
+   "cost_m": 9258.2,
    "decisions": 4991,
    "median_days": 47
   },
   {
    "month": "2026-10",
-   "lodged": 4764,
+   "lodged": 4765,
    "new_dwellings": 11653,
-   "cost_m": 8990.8,
-   "decisions": 4842,
+   "cost_m": 8991.0,
+   "decisions": 4841,
    "median_days": 44
   },
   {
    "month": "2026-11",
-   "lodged": 4532,
-   "new_dwellings": 11880,
-   "cost_m": 7720.8,
-   "decisions": 4436,
+   "lodged": 4533,
+   "new_dwellings": 11881,
+   "cost_m": 7721.6,
+   "decisions": 4435,
    "median_days": 46
   },
   {
    "month": "2026-12",
-   "lodged": 3038,
-   "new_dwellings": 5853,
-   "cost_m": 4718.8,
-   "decisions": 3127,
+   "lodged": 3272,
+   "new_dwellings": 6432,
+   "cost_m": 5354.7,
+   "decisions": 3381,
    "median_days": 44
   }
  ],
  "councils": [
   {
    "council": "Central Coast Council",
-   "lodged": 2020,
-   "new_dwellings": 2630,
-   "cost_m": 2115.2,
-   "decisions": 1989,
-   "median_days": 58,
-   "pct_within_benchmark": 38.9,
-   "open": 428
+   "lodged": 2032,
+   "new_dwellings": 2634,
+   "cost_m": 2120.0,
+   "decisions": 1997,
+   "median_days": 59,
+   "pct_within_benchmark": 38.8,
+   "open": 431
   },
   {
    "council": "Lake Macquarie City Council",
-   "lodged": 1951,
-   "new_dwellings": 2147,
-   "cost_m": 2118.2,
-   "decisions": 1835,
+   "lodged": 1960,
+   "new_dwellings": 2153,
+   "cost_m": 2128.5,
+   "decisions": 1846,
    "median_days": 64,
-   "pct_within_benchmark": 31.7,
-   "open": 522
+   "pct_within_benchmark": 31.6,
+   "open": 520
   },
   {
    "council": "Council of the City of Sydney",
-   "lodged": 1719,
-   "new_dwellings": 9533,
-   "cost_m": 10462.1,
-   "decisions": 1703,
+   "lodged": 1725,
+   "new_dwellings": 9750,
+   "cost_m": 10659.6,
+   "decisions": 1707,
    "median_days": 37,
-   "pct_within_benchmark": 52.6,
-   "open": 221
+   "pct_within_benchmark": 52.7,
+   "open": 223
   },
   {
    "council": "Inner West Council",
-   "lodged": 1431,
-   "new_dwellings": 2602,
-   "cost_m": 1551.5,
-   "decisions": 1479,
+   "lodged": 1442,
+   "new_dwellings": 2608,
+   "cost_m": 1555.7,
+   "decisions": 1484,
    "median_days": 64,
-   "pct_within_benchmark": 32.3,
-   "open": 229
+   "pct_within_benchmark": 32.2,
+   "open": 235
   },
   {
    "council": "Newcastle City Council",
-   "lodged": 1415,
-   "new_dwellings": 3979,
-   "cost_m": 1778.5,
-   "decisions": 1294,
+   "lodged": 1423,
+   "new_dwellings": 3985,
+   "cost_m": 1797.7,
+   "decisions": 1307,
    "median_days": 36,
-   "pct_within_benchmark": 52.7,
-   "open": 208
+   "pct_within_benchmark": 52.9,
+   "open": 203
   },
   {
    "council": "Northern Beaches Council",
-   "lodged": 1406,
-   "new_dwellings": 2302,
-   "cost_m": 1969.5,
+   "lodged": 1416,
+   "new_dwellings": 2315,
+   "cost_m": 1981.3,
    "decisions": 1545,
    "median_days": 68,
    "pct_within_benchmark": 25.0,
-   "open": 246
+   "open": 256
   },
   {
    "council": "The Hills Shire Council",
-   "lodged": 1203,
-   "new_dwellings": 5696,
-   "cost_m": 4752.2,
-   "decisions": 1307,
-   "median_days": 64,
-   "pct_within_benchmark": 28.0,
-   "open": 191
+   "lodged": 1211,
+   "new_dwellings": 5698,
+   "cost_m": 4771.6,
+   "decisions": 1317,
+   "median_days": 65,
+   "pct_within_benchmark": 27.9,
+   "open": 189
   },
   {
    "council": "Wollondilly Shire Council",
@@ -289,47 +289,47 @@
    "decisions": 1157,
    "median_days": 29,
    "pct_within_benchmark": 61.9,
-   "open": 150
+   "open": 149
   },
   {
    "council": "Shoalhaven City Council",
-   "lodged": 1158,
-   "new_dwellings": 1305,
-   "cost_m": 936.9,
-   "decisions": 1162,
+   "lodged": 1166,
+   "new_dwellings": 1312,
+   "cost_m": 942.5,
+   "decisions": 1164,
    "median_days": 61,
-   "pct_within_benchmark": 30.5,
-   "open": 225
+   "pct_within_benchmark": 30.4,
+   "open": 230
   },
   {
    "council": "Wollongong City Council",
-   "lodged": 1100,
-   "new_dwellings": 1450,
-   "cost_m": 1427.1,
-   "decisions": 1028,
+   "lodged": 1110,
+   "new_dwellings": 1456,
+   "cost_m": 1433.8,
+   "decisions": 1031,
    "median_days": 50,
-   "pct_within_benchmark": 39.1,
-   "open": 229
+   "pct_within_benchmark": 39.2,
+   "open": 235
   },
   {
    "council": "Mid-Coast Council",
-   "lodged": 1097,
-   "new_dwellings": 1107,
-   "cost_m": 563.8,
-   "decisions": 1016,
+   "lodged": 1102,
+   "new_dwellings": 1109,
+   "cost_m": 565.0,
+   "decisions": 1019,
    "median_days": 33,
-   "pct_within_benchmark": 57.7,
-   "open": 192
+   "pct_within_benchmark": 57.8,
+   "open": 194
   },
   {
    "council": "Blacktown City Council",
-   "lodged": 1094,
-   "new_dwellings": 4681,
-   "cost_m": 2942.6,
-   "decisions": 1062,
+   "lodged": 1096,
+   "new_dwellings": 4682,
+   "cost_m": 2944.2,
+   "decisions": 1068,
    "median_days": 56,
-   "pct_within_benchmark": 35.2,
-   "open": 284
+   "pct_within_benchmark": 35.4,
+   "open": 280
   },
   {
    "council": "Tweed Shire Council",
@@ -343,133 +343,133 @@
   },
   {
    "council": "Sutherland Shire Council",
-   "lodged": 1017,
-   "new_dwellings": 1660,
-   "cost_m": 1728.4,
-   "decisions": 936,
+   "lodged": 1022,
+   "new_dwellings": 1669,
+   "cost_m": 1734.0,
+   "decisions": 939,
    "median_days": 88,
    "pct_within_benchmark": 9.2,
-   "open": 228
+   "open": 230
   },
   {
    "council": "Maitland City Council",
-   "lodged": 1013,
-   "new_dwellings": 753,
-   "cost_m": 829.7,
-   "decisions": 939,
+   "lodged": 1016,
+   "new_dwellings": 778,
+   "cost_m": 848.4,
+   "decisions": 941,
    "median_days": 31,
-   "pct_within_benchmark": 57.1,
+   "pct_within_benchmark": 57.2,
    "open": 168
   },
   {
    "council": "Camden Council",
-   "lodged": 941,
-   "new_dwellings": 1464,
-   "cost_m": 1566.9,
-   "decisions": 918,
+   "lodged": 944,
+   "new_dwellings": 1466,
+   "cost_m": 1568.9,
+   "decisions": 929,
    "median_days": 34,
    "pct_within_benchmark": 56.3,
-   "open": 132
+   "open": 124
   },
   {
    "council": "Port Macquarie-Hastings Council",
-   "lodged": 936,
+   "lodged": 938,
    "new_dwellings": 1286,
-   "cost_m": 652.7,
-   "decisions": 923,
+   "cost_m": 652.9,
+   "decisions": 928,
    "median_days": 56,
    "pct_within_benchmark": 33.5,
-   "open": 181
+   "open": 178
   },
   {
    "council": "Cessnock City Council",
-   "lodged": 892,
-   "new_dwellings": 978,
-   "cost_m": 668.6,
-   "decisions": 872,
+   "lodged": 894,
+   "new_dwellings": 980,
+   "cost_m": 671.0,
+   "decisions": 878,
    "median_days": 33,
    "pct_within_benchmark": 59.5,
-   "open": 116
+   "open": 112
   },
   {
    "council": "Woollahra Municipal Council",
-   "lodged": 880,
-   "new_dwellings": 1427,
-   "cost_m": 2257.7,
-   "decisions": 816,
+   "lodged": 882,
+   "new_dwellings": 1428,
+   "cost_m": 2257.8,
+   "decisions": 820,
    "median_days": 75,
-   "pct_within_benchmark": 19.1,
-   "open": 187
+   "pct_within_benchmark": 19.4,
+   "open": 185
   },
   {
    "council": "Cumberland Council",
-   "lodged": 868,
-   "new_dwellings": 4277,
-   "cost_m": 1856.4,
-   "decisions": 758,
+   "lodged": 873,
+   "new_dwellings": 4291,
+   "cost_m": 1865.8,
+   "decisions": 762,
    "median_days": 78,
-   "pct_within_benchmark": 14.9,
-   "open": 152
+   "pct_within_benchmark": 15.1,
+   "open": 153
   },
   {
    "council": "Coffs Harbour City Council",
    "lodged": 834,
    "new_dwellings": 1004,
    "cost_m": 462.1,
-   "decisions": 818,
+   "decisions": 823,
    "median_days": 21,
-   "pct_within_benchmark": 69.4,
-   "open": 98
+   "pct_within_benchmark": 69.5,
+   "open": 93
   },
   {
    "council": "Canterbury-Bankstown Council",
    "lodged": 828,
    "new_dwellings": 2904,
    "cost_m": 1362.2,
-   "decisions": 727,
+   "decisions": 732,
    "median_days": 63,
-   "pct_within_benchmark": 26.5,
-   "open": 148
+   "pct_within_benchmark": 26.4,
+   "open": 142
   },
   {
    "council": "Campbelltown City Council",
-   "lodged": 806,
+   "lodged": 807,
    "new_dwellings": 1207,
-   "cost_m": 2443.8,
-   "decisions": 708,
+   "cost_m": 2458.9,
+   "decisions": 712,
    "median_days": 38,
-   "pct_within_benchmark": 54.8,
-   "open": 96
+   "pct_within_benchmark": 55.1,
+   "open": 93
   },
   {
    "council": "Penrith City Council",
-   "lodged": 801,
-   "new_dwellings": 3591,
-   "cost_m": 2023.1,
-   "decisions": 657,
+   "lodged": 804,
+   "new_dwellings": 3600,
+   "cost_m": 2026.8,
+   "decisions": 661,
    "median_days": 57,
-   "pct_within_benchmark": 33.5,
-   "open": 224
+   "pct_within_benchmark": 33.4,
+   "open": 223
   },
   {
    "council": "Port Stephens Council",
-   "lodged": 770,
-   "new_dwellings": 474,
-   "cost_m": 709.4,
+   "lodged": 771,
+   "new_dwellings": 475,
+   "cost_m": 709.6,
    "decisions": 715,
    "median_days": 29,
    "pct_within_benchmark": 59.9,
-   "open": 116
+   "open": 117
   },
   {
    "council": "Wagga Wagga City Council",
-   "lodged": 747,
+   "lodged": 748,
    "new_dwellings": 494,
-   "cost_m": 497.2,
-   "decisions": 711,
+   "cost_m": 497.3,
+   "decisions": 712,
    "median_days": 30,
-   "pct_within_benchmark": 66.0,
-   "open": 81
+   "pct_within_benchmark": 65.9,
+   "open": 80
   },
   {
    "council": "Randwick City Council",
@@ -479,257 +479,257 @@
    "decisions": 682,
    "median_days": 56,
    "pct_within_benchmark": 35.2,
-   "open": 153
+   "open": 152
   },
   {
    "council": "City of Parramatta Council",
-   "lodged": 728,
-   "new_dwellings": 10566,
-   "cost_m": 7726.4,
-   "decisions": 662,
+   "lodged": 733,
+   "new_dwellings": 10719,
+   "cost_m": 7898.8,
+   "decisions": 668,
    "median_days": 70,
-   "pct_within_benchmark": 24.6,
-   "open": 185
+   "pct_within_benchmark": 24.9,
+   "open": 184
   },
   {
    "council": "Shellharbour City Council",
-   "lodged": 717,
-   "new_dwellings": 946,
-   "cost_m": 1058.6,
-   "decisions": 714,
+   "lodged": 725,
+   "new_dwellings": 951,
+   "cost_m": 1062.1,
+   "decisions": 722,
    "median_days": 34,
    "pct_within_benchmark": 60.8,
    "open": 92
   },
   {
    "council": "Blue Mountains City Council",
-   "lodged": 693,
-   "new_dwellings": 438,
-   "cost_m": 269.2,
-   "decisions": 623,
+   "lodged": 699,
+   "new_dwellings": 440,
+   "cost_m": 271.1,
+   "decisions": 629,
    "median_days": 65,
-   "pct_within_benchmark": 27.1,
+   "pct_within_benchmark": 27.2,
    "open": 160
   },
   {
-   "council": "Liverpool City Council",
-   "lodged": 680,
-   "new_dwellings": 2413,
-   "cost_m": 1665.0,
-   "decisions": 644,
-   "median_days": 92,
-   "pct_within_benchmark": 20.2,
-   "open": 182
+   "council": "Dubbo Regional Council",
+   "lodged": 681,
+   "new_dwellings": 727,
+   "cost_m": 381.6,
+   "decisions": 686,
+   "median_days": 35,
+   "pct_within_benchmark": 58.0,
+   "open": 77
   },
   {
-   "council": "Dubbo Regional Council",
-   "lodged": 678,
-   "new_dwellings": 725,
-   "cost_m": 381.2,
-   "decisions": 681,
-   "median_days": 35,
-   "pct_within_benchmark": 57.9,
-   "open": 79
+   "council": "Liverpool City Council",
+   "lodged": 681,
+   "new_dwellings": 2414,
+   "cost_m": 1665.6,
+   "decisions": 649,
+   "median_days": 92,
+   "pct_within_benchmark": 20.2,
+   "open": 178
   },
   {
    "council": "Byron Shire Council",
-   "lodged": 671,
-   "new_dwellings": 604,
-   "cost_m": 538.9,
-   "decisions": 583,
+   "lodged": 677,
+   "new_dwellings": 608,
+   "cost_m": 543.1,
+   "decisions": 586,
    "median_days": 62,
-   "pct_within_benchmark": 35.0,
-   "open": 173
+   "pct_within_benchmark": 35.2,
+   "open": 176
   },
   {
    "council": "Waverley Council",
-   "lodged": 661,
+   "lodged": 662,
    "new_dwellings": 1323,
-   "cost_m": 934.0,
-   "decisions": 586,
-   "median_days": 48,
+   "cost_m": 934.1,
+   "decisions": 589,
+   "median_days": 49,
    "pct_within_benchmark": 37.4,
-   "open": 124
+   "open": 122
   },
   {
    "council": "Clarence Valley Council",
-   "lodged": 655,
-   "new_dwellings": 648,
-   "cost_m": 278.1,
+   "lodged": 659,
+   "new_dwellings": 651,
+   "cost_m": 280.1,
    "decisions": 606,
    "median_days": 42,
    "pct_within_benchmark": 48.8,
-   "open": 136
+   "open": 140
   },
   {
    "council": "Queanbeyan-Palerang Regional Council",
-   "lodged": 617,
-   "new_dwellings": 824,
-   "cost_m": 833.0,
-   "decisions": 557,
+   "lodged": 618,
+   "new_dwellings": 825,
+   "cost_m": 833.2,
+   "decisions": 560,
    "median_days": 54,
-   "pct_within_benchmark": 37.2,
-   "open": 88
+   "pct_within_benchmark": 37.1,
+   "open": 86
   },
   {
    "council": "The Council of the Shire of Hornsby",
-   "lodged": 615,
-   "new_dwellings": 1029,
-   "cost_m": 855.8,
-   "decisions": 567,
+   "lodged": 617,
+   "new_dwellings": 1030,
+   "cost_m": 858.3,
+   "decisions": 573,
    "median_days": 65,
-   "pct_within_benchmark": 25.4,
-   "open": 122
+   "pct_within_benchmark": 25.5,
+   "open": 117
   },
   {
    "council": "Wingecarribee Shire Council",
-   "lodged": 574,
+   "lodged": 575,
    "new_dwellings": 537,
    "cost_m": 654.3,
-   "decisions": 537,
+   "decisions": 539,
    "median_days": 46,
    "pct_within_benchmark": 44.9,
-   "open": 132
+   "open": 131
   },
   {
    "council": "Albury City Council",
-   "lodged": 555,
-   "new_dwellings": 387,
-   "cost_m": 380.8,
-   "decisions": 513,
+   "lodged": 560,
+   "new_dwellings": 391,
+   "cost_m": 382.7,
+   "decisions": 526,
    "median_days": 61,
    "pct_within_benchmark": 25.7,
-   "open": 122
+   "open": 114
+  },
+  {
+   "council": "Bayside Council",
+   "lodged": 556,
+   "new_dwellings": 3108,
+   "cost_m": 1487.7,
+   "decisions": 574,
+   "median_days": 64,
+   "pct_within_benchmark": 30.3,
+   "open": 101
   },
   {
    "council": "Eurobodalla Shire Council",
-   "lodged": 553,
-   "new_dwellings": 379,
-   "cost_m": 250.7,
+   "lodged": 554,
+   "new_dwellings": 380,
+   "cost_m": 251.2,
    "decisions": 561,
    "median_days": 29,
    "pct_within_benchmark": 61.7,
    "open": 67
   },
   {
-   "council": "Bayside Council",
-   "lodged": 552,
-   "new_dwellings": 3106,
-   "cost_m": 1435.3,
-   "decisions": 570,
-   "median_days": 65,
-   "pct_within_benchmark": 30.4,
-   "open": 101
-  },
-  {
    "council": "Ku-ring-gai Council",
-   "lodged": 543,
-   "new_dwellings": 1657,
-   "cost_m": 1406.9,
-   "decisions": 519,
+   "lodged": 547,
+   "new_dwellings": 1666,
+   "cost_m": 1414.4,
+   "decisions": 522,
    "median_days": 77,
-   "pct_within_benchmark": 20.6,
-   "open": 132
+   "pct_within_benchmark": 20.5,
+   "open": 133
   },
   {
    "council": "Tamworth Regional Council",
-   "lodged": 473,
-   "new_dwellings": 528,
-   "cost_m": 658.1,
-   "decisions": 483,
+   "lodged": 477,
+   "new_dwellings": 529,
+   "cost_m": 658.9,
+   "decisions": 484,
    "median_days": 55,
-   "pct_within_benchmark": 40.2,
-   "open": 87
+   "pct_within_benchmark": 40.1,
+   "open": 90
   },
   {
    "council": "Lismore City Council",
-   "lodged": 424,
-   "new_dwellings": 584,
-   "cost_m": 334.0,
-   "decisions": 429,
+   "lodged": 431,
+   "new_dwellings": 589,
+   "cost_m": 337.2,
+   "decisions": 435,
    "median_days": 16,
-   "pct_within_benchmark": 74.4,
-   "open": 33
+   "pct_within_benchmark": 74.5,
+   "open": 35
+  },
+  {
+   "council": "Georges River Council",
+   "lodged": 423,
+   "new_dwellings": 1541,
+   "cost_m": 524.0,
+   "decisions": 428,
+   "median_days": 64,
+   "pct_within_benchmark": 26.9,
+   "open": 67
   },
   {
    "council": "Hawkesbury City Council",
    "lodged": 422,
    "new_dwellings": 434,
    "cost_m": 682.6,
-   "decisions": 381,
+   "decisions": 382,
    "median_days": 57,
-   "pct_within_benchmark": 27.6,
-   "open": 90
-  },
-  {
-   "council": "Georges River Council",
-   "lodged": 419,
-   "new_dwellings": 1521,
-   "cost_m": 504.0,
-   "decisions": 426,
-   "median_days": 64,
-   "pct_within_benchmark": 26.8,
-   "open": 66
+   "pct_within_benchmark": 27.7,
+   "open": 89
   },
   {
    "council": "Orange City Council",
    "lodged": 391,
    "new_dwellings": 260,
    "cost_m": 322.0,
-   "decisions": 381,
-   "median_days": 41,
-   "pct_within_benchmark": 49.9,
-   "open": 52
+   "decisions": 384,
+   "median_days": 40,
+   "pct_within_benchmark": 50.3,
+   "open": 49
   },
   {
    "council": "Ballina Shire Council",
-   "lodged": 386,
-   "new_dwellings": 496,
-   "cost_m": 449.5,
+   "lodged": 390,
+   "new_dwellings": 500,
+   "cost_m": 452.2,
    "decisions": 402,
    "median_days": 54,
    "pct_within_benchmark": 42.8,
-   "open": 81
+   "open": 85
   },
   {
    "council": "Willoughby City Council",
    "lodged": 386,
    "new_dwellings": 1261,
    "cost_m": 1037.9,
-   "decisions": 412,
+   "decisions": 414,
    "median_days": 61,
-   "pct_within_benchmark": 29.4,
-   "open": 46
+   "pct_within_benchmark": 29.7,
+   "open": 44
   },
   {
    "council": "Murray River Council",
-   "lodged": 380,
-   "new_dwellings": 148,
-   "cost_m": 183.7,
+   "lodged": 382,
+   "new_dwellings": 149,
+   "cost_m": 184.3,
    "decisions": 383,
    "median_days": 29,
    "pct_within_benchmark": 62.4,
-   "open": 55
+   "open": 57
   },
   {
    "council": "North Sydney Council",
-   "lodged": 376,
+   "lodged": 378,
    "new_dwellings": 1587,
-   "cost_m": 909.8,
+   "cost_m": 910.0,
    "decisions": 346,
    "median_days": 70,
    "pct_within_benchmark": 21.7,
-   "open": 83
+   "open": 85
   },
   {
    "council": "Ryde City Council",
-   "lodged": 373,
-   "new_dwellings": 4322,
-   "cost_m": 2069.2,
+   "lodged": 376,
+   "new_dwellings": 4323,
+   "cost_m": 2071.8,
    "decisions": 366,
    "median_days": 78,
    "pct_within_benchmark": 19.4,
-   "open": 74
+   "open": 77
   },
   {
    "council": "Bathurst Regional Council",
@@ -746,9 +746,9 @@
    "lodged": 365,
    "new_dwellings": 253,
    "cost_m": 263.1,
-   "decisions": 338,
+   "decisions": 339,
    "median_days": 49,
-   "pct_within_benchmark": 43.5,
+   "pct_within_benchmark": 43.4,
    "open": 69
   },
   {
@@ -763,93 +763,93 @@
   },
   {
    "council": "Mid-Western Regional Council",
-   "lodged": 346,
+   "lodged": 347,
    "new_dwellings": 172,
-   "cost_m": 127.5,
-   "decisions": 316,
-   "median_days": 50,
-   "pct_within_benchmark": 44.3,
-   "open": 68
+   "cost_m": 127.6,
+   "decisions": 319,
+   "median_days": 49,
+   "pct_within_benchmark": 44.8,
+   "open": 66
   },
   {
    "council": "Nambucca Valley Council",
-   "lodged": 338,
-   "new_dwellings": 214,
-   "cost_m": 124.1,
-   "decisions": 330,
+   "lodged": 343,
+   "new_dwellings": 218,
+   "cost_m": 125.0,
+   "decisions": 333,
    "median_days": 28,
-   "pct_within_benchmark": 74.5,
-   "open": 40
-  },
-  {
-   "council": "City of Canada Bay Council",
-   "lodged": 334,
-   "new_dwellings": 1537,
-   "cost_m": 774.8,
-   "decisions": 304,
-   "median_days": 54,
-   "pct_within_benchmark": 42.1,
-   "open": 81
-  },
-  {
-   "council": "Griffith City Council",
-   "lodged": 312,
-   "new_dwellings": 433,
-   "cost_m": 405.9,
-   "decisions": 289,
-   "median_days": 37,
-   "pct_within_benchmark": 55.7,
-   "open": 36
-  },
-  {
-   "council": "Goulburn Mulwaree Council",
-   "lodged": 294,
-   "new_dwellings": 194,
-   "cost_m": 363.6,
-   "decisions": 310,
-   "median_days": 65,
-   "pct_within_benchmark": 31.0,
+   "pct_within_benchmark": 74.8,
    "open": 42
   },
   {
+   "council": "City of Canada Bay Council",
+   "lodged": 336,
+   "new_dwellings": 1537,
+   "cost_m": 775.7,
+   "decisions": 307,
+   "median_days": 54,
+   "pct_within_benchmark": 42.0,
+   "open": 80
+  },
+  {
+   "council": "Griffith City Council",
+   "lodged": 313,
+   "new_dwellings": 433,
+   "cost_m": 405.9,
+   "decisions": 291,
+   "median_days": 37,
+   "pct_within_benchmark": 55.7,
+   "open": 34
+  },
+  {
+   "council": "Goulburn Mulwaree Council",
+   "lodged": 295,
+   "new_dwellings": 194,
+   "cost_m": 364.1,
+   "decisions": 310,
+   "median_days": 65,
+   "pct_within_benchmark": 31.0,
+   "open": 43
+  },
+  {
    "council": "Singleton Council",
-   "lodged": 290,
+   "lodged": 293,
    "new_dwellings": 173,
-   "cost_m": 115.3,
-   "decisions": 294,
-   "median_days": 48,
-   "pct_within_benchmark": 45.9,
-   "open": 50
+   "cost_m": 116.2,
+   "decisions": 295,
+   "median_days": 49,
+   "pct_within_benchmark": 45.8,
+   "open": 52
   },
   {
    "council": "Yass Valley Council",
    "lodged": 286,
    "new_dwellings": 379,
    "cost_m": 155.2,
-   "decisions": 320,
-   "median_days": 78,
-   "pct_within_benchmark": 27.2,
-   "open": 44
+   "decisions": 321,
+   "median_days": 77,
+   "pct_within_benchmark": 27.1,
+   "open": 43
   },
   {
    "council": "Kempsey Shire Council",
    "lodged": 283,
    "new_dwellings": 190,
    "cost_m": 183.7,
-   "decisions": 263,
+   "decisions": 264,
    "median_days": 70,
-   "pct_within_benchmark": 28.5,
-   "open": 78
+   "pct_within_benchmark": 28.4,
+   "open": 77
   },
   {
    "council": "Snowy Monaro Regional Council",
-   "lodged": 274,
+   "lodged": 275,
    "new_dwellings": 222,
    "cost_m": 165.1,
    "decisions": 291,
    "median_days": 22,
    "pct_within_benchmark": 69.1,
-   "open": 30
+   "open": 31
   },
   {
    "council": "Wentworth Shire Council",
@@ -862,44 +862,44 @@
    "open": 27
   },
   {
+   "council": "Mosman Municipal Council",
+   "lodged": 243,
+   "new_dwellings": 404,
+   "cost_m": 686.3,
+   "decisions": 244,
+   "median_days": 76,
+   "pct_within_benchmark": 22.1,
+   "open": 80
+  },
+  {
    "council": "The Council of the Municipality of Kiama",
-   "lodged": 241,
+   "lodged": 242,
    "new_dwellings": 403,
-   "cost_m": 240.1,
+   "cost_m": 240.9,
    "decisions": 227,
    "median_days": 65,
    "pct_within_benchmark": 27.8,
-   "open": 38
-  },
-  {
-   "council": "Mosman Municipal Council",
-   "lodged": 241,
-   "new_dwellings": 399,
-   "cost_m": 685.9,
-   "decisions": 239,
-   "median_days": 78,
-   "pct_within_benchmark": 21.8,
-   "open": 83
+   "open": 39
   },
   {
    "council": "Richmond Valley Council",
-   "lodged": 223,
-   "new_dwellings": 99,
-   "cost_m": 65.8,
-   "decisions": 219,
+   "lodged": 226,
+   "new_dwellings": 100,
+   "cost_m": 66.1,
+   "decisions": 220,
    "median_days": 35,
-   "pct_within_benchmark": 57.5,
-   "open": 23
+   "pct_within_benchmark": 57.7,
+   "open": 25
   },
   {
    "council": "Armidale Regional Council",
-   "lodged": 217,
-   "new_dwellings": 142,
-   "cost_m": 101.3,
+   "lodged": 222,
+   "new_dwellings": 144,
+   "cost_m": 101.8,
    "decisions": 209,
    "median_days": 46,
    "pct_within_benchmark": 43.5,
-   "open": 44
+   "open": 49
   },
   {
    "council": "Hilltops Council",
@@ -913,12 +913,12 @@
   },
   {
    "council": "Cabonne Shire Council",
-   "lodged": 198,
-   "new_dwellings": 85,
-   "cost_m": 73.7,
-   "decisions": 172,
+   "lodged": 200,
+   "new_dwellings": 86,
+   "cost_m": 73.8,
+   "decisions": 174,
    "median_days": 21,
-   "pct_within_benchmark": 65.1,
+   "pct_within_benchmark": 65.5,
    "open": 30
   },
   {
@@ -926,29 +926,29 @@
    "lodged": 197,
    "new_dwellings": 171,
    "cost_m": 158.7,
-   "decisions": 171,
+   "decisions": 172,
    "median_days": 43,
-   "pct_within_benchmark": 44.4,
-   "open": 35
+   "pct_within_benchmark": 44.2,
+   "open": 34
   },
   {
    "council": "Lane Cove Municipal Council",
-   "lodged": 194,
-   "new_dwellings": 2808,
-   "cost_m": 756.4,
-   "decisions": 186,
-   "median_days": 45,
-   "pct_within_benchmark": 45.2,
-   "open": 28
+   "lodged": 195,
+   "new_dwellings": 2816,
+   "cost_m": 758.4,
+   "decisions": 189,
+   "median_days": 47,
+   "pct_within_benchmark": 44.4,
+   "open": 26
   },
   {
    "council": "Dungog Shire Council",
-   "lodged": 190,
+   "lodged": 192,
    "new_dwellings": 77,
-   "cost_m": 59.7,
-   "decisions": 200,
+   "cost_m": 60.0,
+   "decisions": 202,
    "median_days": 48,
-   "pct_within_benchmark": 43.0,
+   "pct_within_benchmark": 43.1,
    "open": 33
   },
   {
@@ -956,19 +956,19 @@
    "lodged": 181,
    "new_dwellings": 406,
    "cost_m": 539.3,
-   "decisions": 168,
+   "decisions": 169,
    "median_days": 67,
-   "pct_within_benchmark": 25.0,
-   "open": 35
+   "pct_within_benchmark": 24.9,
+   "open": 34
   },
   {
    "council": "The Council of the Municipality of Hunters Hill",
-   "lodged": 177,
+   "lodged": 178,
    "new_dwellings": 118,
    "cost_m": 161.2,
-   "decisions": 169,
+   "decisions": 170,
    "median_days": 96,
-   "pct_within_benchmark": 21.3,
+   "pct_within_benchmark": 21.2,
    "open": 42
   },
   {
@@ -1016,10 +1016,10 @@
    "lodged": 147,
    "new_dwellings": 512,
    "cost_m": 460.0,
-   "decisions": 126,
+   "decisions": 127,
    "median_days": 45,
-   "pct_within_benchmark": 44.4,
-   "open": 22
+   "pct_within_benchmark": 44.9,
+   "open": 21
   },
   {
    "council": "Lithgow City Council",
@@ -1069,7 +1069,7 @@
    "decisions": 118,
    "median_days": 31,
    "pct_within_benchmark": 61.0,
-   "open": 17
+   "open": 16
   },
   {
    "council": "Parkes Shire Council",
@@ -1093,33 +1093,33 @@
   },
   {
    "council": "Bellingen Shire Council",
-   "lodged": 121,
-   "new_dwellings": 81,
-   "cost_m": 36.6,
-   "decisions": 115,
+   "lodged": 122,
+   "new_dwellings": 82,
+   "cost_m": 36.8,
+   "decisions": 119,
    "median_days": 65,
-   "pct_within_benchmark": 36.5,
-   "open": 22
+   "pct_within_benchmark": 37.0,
+   "open": 19
   },
   {
    "council": "Broken Hill City Council",
-   "lodged": 121,
-   "new_dwellings": 34,
-   "cost_m": 21.0,
-   "decisions": 119,
-   "median_days": 19,
-   "pct_within_benchmark": 74.8,
-   "open": 9
+   "lodged": 122,
+   "new_dwellings": 35,
+   "cost_m": 21.3,
+   "decisions": 120,
+   "median_days": 20,
+   "pct_within_benchmark": 75.0,
+   "open": 8
   },
   {
    "council": "Berrigan Shire Council",
-   "lodged": 115,
+   "lodged": 116,
    "new_dwellings": 31,
    "cost_m": 69.2,
-   "decisions": 129,
-   "median_days": 25,
-   "pct_within_benchmark": 65.1,
-   "open": 14
+   "decisions": 134,
+   "median_days": 24,
+   "pct_within_benchmark": 66.4,
+   "open": 10
   },
   {
    "council": "Inverell Shire Council",
@@ -1133,13 +1133,13 @@
   },
   {
    "council": "Forbes Shire Council",
-   "lodged": 113,
+   "lodged": 114,
    "new_dwellings": 82,
    "cost_m": 55.7,
    "decisions": 110,
    "median_days": 44,
    "pct_within_benchmark": 45.5,
-   "open": 17
+   "open": 18
   },
   {
    "council": "Gunnedah Shire Council",
@@ -1206,20 +1206,20 @@
    "lodged": 88,
    "new_dwellings": 41,
    "cost_m": 78.1,
-   "decisions": 82,
+   "decisions": 85,
    "median_days": 6,
-   "pct_within_benchmark": 92.7,
-   "open": 6
+   "pct_within_benchmark": 91.8,
+   "open": 3
   },
   {
    "council": "Moree Plains Shire Council",
    "lodged": 85,
    "new_dwellings": 24,
    "cost_m": 87.5,
-   "decisions": 82,
+   "decisions": 84,
    "median_days": 26,
-   "pct_within_benchmark": 67.1,
-   "open": 8
+   "pct_within_benchmark": 66.7,
+   "open": 6
   },
   {
    "council": "Kyogle Council",
@@ -1273,23 +1273,23 @@
   },
   {
    "council": "Coolamon Shire Council",
-   "lodged": 64,
-   "new_dwellings": 33,
-   "cost_m": 19.3,
+   "lodged": 65,
+   "new_dwellings": 34,
+   "cost_m": 20.1,
    "decisions": 69,
    "median_days": 31,
    "pct_within_benchmark": 62.3,
-   "open": 5
+   "open": 6
   },
   {
    "council": "Warrumbungle Shire Council",
-   "lodged": 63,
+   "lodged": 64,
    "new_dwellings": 16,
-   "cost_m": 33.9,
+   "cost_m": 34.7,
    "decisions": 80,
    "median_days": 92,
    "pct_within_benchmark": 16.2,
-   "open": 8
+   "open": 9
   },
   {
    "council": "Murrumbidgee Council",
@@ -1316,10 +1316,10 @@
    "lodged": 56,
    "new_dwellings": 23,
    "cost_m": 35.6,
-   "decisions": 54,
+   "decisions": 55,
    "median_days": 13,
-   "pct_within_benchmark": 74.1,
-   "open": 8
+   "pct_within_benchmark": 74.5,
+   "open": 7
   },
   {
    "council": "Narrandera Shire Council",
@@ -1333,12 +1333,12 @@
   },
   {
    "council": "Weddin Shire Council",
-   "lodged": 52,
+   "lodged": 53,
    "new_dwellings": 24,
    "cost_m": 10.3,
-   "decisions": 48,
+   "decisions": 49,
    "median_days": 24,
-   "pct_within_benchmark": 70.8,
+   "pct_within_benchmark": 71.4,
    "open": 10
   },
   {
@@ -1366,9 +1366,9 @@
    "lodged": 41,
    "new_dwellings": 14,
    "cost_m": 35.0,
-   "decisions": 49,
+   "decisions": 50,
    "median_days": 68,
-   "pct_within_benchmark": 26.5,
+   "pct_within_benchmark": 26.0,
    "open": 5
   },
   {
@@ -1442,6 +1442,16 @@
    "open": 0
   },
   {
+   "council": "Bourke Shire Council",
+   "lodged": 17,
+   "new_dwellings": 6,
+   "cost_m": 68.7,
+   "decisions": 22,
+   "median_days": 52,
+   "pct_within_benchmark": 40.9,
+   "open": 2
+  },
+  {
    "council": "Balranald Shire Council",
    "lodged": 16,
    "new_dwellings": 3,
@@ -1449,16 +1459,6 @@
    "decisions": 16,
    "median_days": 18,
    "pct_within_benchmark": 81.2,
-   "open": 1
-  },
-  {
-   "council": "Bourke Shire Council",
-   "lodged": 16,
-   "new_dwellings": 6,
-   "cost_m": 65.2,
-   "decisions": 22,
-   "median_days": 52,
-   "pct_within_benchmark": 40.9,
    "open": 1
   },
   {
@@ -1495,89 +1495,89 @@
  "types": [
   {
    "type": "Erection of a new structure",
-   "count": 29452
+   "count": 29573
   },
   {
    "type": "Dwelling house",
-   "count": 21961
+   "count": 22062
   },
   {
    "type": "Alterations or additions to an existing building or structure",
-   "count": 18063
+   "count": 18140
   },
   {
    "type": "Residential Accommodation",
-   "count": 7735
+   "count": 7764
   },
   {
    "type": "Demolition",
-   "count": 7606
+   "count": 7654
   },
   {
    "type": "Subdivision",
-   "count": 5675
+   "count": 5699
   },
   {
    "type": "Shed",
-   "count": 4541
+   "count": 4556
   },
   {
    "type": "Swimming pool",
-   "count": 4053
+   "count": 4064
   },
   {
    "type": "Change of use of land or a building or the classification of a building under the Building Code of Australia",
-   "count": 2833
+   "count": 2854
   },
   {
    "type": "Secondary dwelling",
-   "count": 2420
+   "count": 2424
   },
   {
    "type": "Earthworks, retaining walls and structural support",
-   "count": 2189
+   "count": 2201
   },
   {
    "type": "Garage, carport or carparking space",
-   "count": 1830
+   "count": 1833
   }
  ],
  "statuses": [
   {
    "status": "Determined",
-   "count": 41391
+   "count": 41636
   },
   {
    "status": "Under Assessment",
-   "count": 7029
+   "count": 7005
   },
   {
    "status": "Additional Information Requested",
-   "count": 2802
+   "count": 2798
   },
   {
    "status": "Withdrawn",
-   "count": 2191
+   "count": 2204
   },
   {
    "status": "Rejected",
-   "count": 336
+   "count": 337
   },
   {
    "status": "Deferred Commencement",
-   "count": 240
+   "count": 241
   },
   {
    "status": "Operational consent issued",
-   "count": 83
+   "count": 85
   },
   {
    "status": "On Exhibition",
-   "count": 33
+   "count": 32
   },
   {
    "status": "Operational consent requested",
-   "count": 22
+   "count": 21
   },
   {
    "status": "Pending Court Appeal",
@@ -1589,7 +1589,7 @@
   },
   {
    "status": "Pending Lodgement",
-   "count": 4
+   "count": 5
   },
   {
    "status": "Open",
@@ -1597,6 +1597,10 @@
   },
   {
    "status": "Operational consent declined",
+   "count": 1
+  },
+  {
+   "status": "Operational consent initiated",
    "count": 1
   }
  ],
@@ -1624,7 +1628,7 @@
   {
    "suburb": "Castle Hill",
    "council": "The Hills Shire Council",
-   "new_dwellings": 2128
+   "new_dwellings": 2129
   },
   {
    "suburb": "Waterloo",
@@ -1659,7 +1663,7 @@
   {
    "suburb": "Epping",
    "council": "City of Parramatta Council",
-   "new_dwellings": 1387
+   "new_dwellings": 1395
   },
   {
    "suburb": "Kingsford",
@@ -1680,7 +1684,7 @@
  "data_quality": [
   {
    "check": "Cost of development recorded as $0 or missing",
-   "count": 9095,
+   "count": 9109,
    "pct": 8.3
   },
   {
@@ -1705,7 +1709,7 @@
   },
   {
    "check": "No location coordinates",
-   "count": 13,
+   "count": 14,
    "pct": 0.0
   },
   {
