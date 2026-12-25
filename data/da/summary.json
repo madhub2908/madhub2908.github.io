@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T23:36+00:00",
- "as_of": "2026-12-24",
+ "generated_at": "2026-12-25T23:32+00:00",
+ "as_of": "2026-12-25",
  "window": {
   "from": "2025-01",
   "to": "2026-12"
@@ -11,10 +11,10 @@
   "lodged_12m": 54897,
   "new_dwellings_12m": 115200,
   "cost_bn_12m": 87.73,
-  "decisions_12m": 53173,
+  "decisions_12m": 53174,
   "median_days_12m": 50,
   "pct_within_benchmark_12m": 41.5,
-  "open_12m": 9365
+  "open_12m": 9364
  },
  "monthly": [
   {
@@ -206,7 +206,7 @@
    "lodged": 3772,
    "new_dwellings": 7531,
    "cost_m": 6522.9,
-   "decisions": 4207,
+   "decisions": 4208,
    "median_days": 44
   }
  ],
@@ -316,10 +316,10 @@
    "lodged": 1110,
    "new_dwellings": 1111,
    "cost_m": 566.2,
-   "decisions": 1044,
+   "decisions": 1045,
    "median_days": 33,
-   "pct_within_benchmark": 57.8,
-   "open": 177
+   "pct_within_benchmark": 57.7,
+   "open": 176
   },
   {
    "council": "Blacktown City Council",
@@ -1545,15 +1545,15 @@
  "statuses": [
   {
    "status": "Determined",
-   "count": 42451
+   "count": 42456
   },
   {
    "status": "Under Assessment",
-   "count": 6548
+   "count": 6547
   },
   {
    "status": "Additional Information Requested",
-   "count": 2896
+   "count": 2892
   },
   {
    "status": "Withdrawn",
